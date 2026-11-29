@@ -1,29 +1,28 @@
 {
-  "pack": 2,
+  "pack": 3,
   "format": 1,
   "date": "2026-11-28",
   "openLiveries": {
-    "version": "2026.11.28",
-    "commit": "606819458624bb8a2b974cfa1bf21191c61e2867"
+    "commit": "5ff56aade39d5b9ae4fc9800ee8fb67022b4e566"
   },
   "skyarium": {
-    "commit": "fe089b80c4c30fe7f1cc969ae2591ff459c9a6e4"
+    "commit": "1ad525ac021c37ed6730733fd8fedf21726cf6f6"
   },
   "files": [
     {
       "name": "card_liveries.json",
-      "size": 1570134,
-      "sha256": "7336bbc2e1b7295cc3cd08ac8ba855818689fbb2c1d0ee0ca7ceb4baeb6d0ce9"
+      "size": 1603224,
+      "sha256": "e49179d57007e8ed7bdb63e69ceb8fe36e01f961aa1f029c8249bcd93722c18c"
     },
     {
       "name": "special_liveries.json",
-      "size": 1262791,
-      "sha256": "262ebc0bd75946983712601e0cd76ab8c818127ff7890d7a1376a84464472883"
+      "size": 1278097,
+      "sha256": "a1ad3ae904edf70e9b87a09898d3655d73a748d097a5d49c5a2810f2d49406ba"
     },
     {
       "name": "marks.json",
-      "size": 2349452,
-      "sha256": "c6424a2ba644086c8c6a0ea3336221164bb4f4fa39014bcd9c09f79fe990c7c0"
+      "size": 2359241,
+      "sha256": "b3c1373f2888a904de0beec8f4289194ab6e9797ee03432747024db367dfcebd"
     },
     {
       "name": "plane_shapes.json",

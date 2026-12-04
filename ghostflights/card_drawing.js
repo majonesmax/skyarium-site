@@ -32,6 +32,27 @@
             })),
           }
         : {}),
+      // A wing's depth and in-flight bend ([y, meters]), its flaps and slats (chord shares in percent).
+      ...(s.depth ? { depth: line(s.depth) } : {}),
+      ...(s.bend ? { bend: line(s.bend) } : {}),
+      ...(s.flaps
+        ? {
+            flaps: {
+              segments: s.flaps.seg.map(([y0, y1, chord, slots]) => ({ y: [m(y0), m(y1)], chord: chord / 100, slots })),
+              ...(s.flaps.det ? { detents: s.flaps.det } : {}),
+            },
+          }
+        : {}),
+      ...(s.slats
+        ? {
+            slats: s.slats.map(([y0, y1, kind, chord, angle]) => ({
+              y: [m(y0), m(y1)],
+              kind: kind === 'k' ? 'krueger' : 'slat',
+              chord: chord / 100,
+              ...(angle !== undefined ? { angle } : {}),
+            })),
+          }
+        : {}),
     });
     // A freighter's `wb`: where its passenger version's first and last window would be.
     const windows = (w) =>
@@ -86,6 +107,24 @@
       if (c.tip.front) shape.wingtip.front = line(c.tip.front);
     }
     if (c.win2) shape.cabin.upperWindows = windows(c.win2);
+    if (c.wfair) shape.fuselage.wingFairing = { x: c.wfair.x.map(m), full: c.wfair.full.map(m), section: line(c.wfair.section) };
+    if (c.gear) {
+      const legKinds = { n: 'nose', m: 'main', b: 'body', c: 'center' };
+      shape.gear = {
+        ground: m(c.gear.g),
+        legs: c.gear.legs.map((g) => ({
+          kind: legKinds[g.k],
+          x: m(g.x),
+          y: m(g.y),
+          wheels: g.n,
+          tire: g.tire.map(m),
+          ...(g.s !== undefined ? { spacing: m(g.s) } : {}),
+          ...(g.t !== undefined ? { tandem: m(g.t) } : {}),
+          ...(g.m ? { mount: g.m === 'f' ? 'fuselage' : 'wing' } : {}),
+          ...(g.top ? { top: g.top.map(m) } : {}),
+        })),
+      };
+    }
     return shape;
   }
 
@@ -457,7 +496,8 @@
     const painted = OL.schemeOn(scheme, shape);
     const logo = painter(painted, shape, side === 'right' ? 'right' : 'left');
     if (side === 'below') return withFonts(OL.renderBelow(scheme, { shape, drawnOn, logo, idPrefix: 'card' }));
-    return withFonts(OL.renderSide(scheme, { shape, side, drawnOn, logo, idPrefix: 'card' }));
+    // Lit as profile art is (Open Liveries' `shading`): round, the wing's shadow, fine lines.
+    return withFonts(OL.renderSide(scheme, { shape, side, drawnOn, logo, idPrefix: 'card', shading: true }));
   }
 
   /** The same as a PNG data URL `width` pixels wide (in a page: drawn through an image and a canvas). */

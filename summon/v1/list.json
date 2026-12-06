@@ -1,0 +1,1509 @@
+{
+ "v": 1,
+ "note": "Summon: invented planes, not real flights.",
+ "each": [
+  3,
+  5
+ ],
+ "tiers": {
+  "common": 0.8,
+  "notable": 0.15,
+  "rare": 0.05
+ },
+ "planes": [
+  {
+   "tier": "common",
+   "airline": "AAL",
+   "type": "A321",
+   "w": 3
+  },
+  {
+   "tier": "common",
+   "airline": "AAL",
+   "type": "B738",
+   "w": 3
+  },
+  {
+   "tier": "common",
+   "airline": "AAL",
+   "type": "A319",
+   "w": 3
+  },
+  {
+   "tier": "common",
+   "airline": "AAL",
+   "type": "B38M",
+   "w": 3
+  },
+  {
+   "tier": "common",
+   "airline": "AAL",
+   "type": "A21N",
+   "w": 3
+  },
+  {
+   "tier": "common",
+   "airline": "AAL",
+   "type": "E75L",
+   "w": 3
+  },
+  {
+   "tier": "common",
+   "airline": "DAL",
+   "type": "A321",
+   "w": 3
+  },
+  {
+   "tier": "common",
+   "airline": "DAL",
+   "type": "B739",
+   "w": 3
+  },
+  {
+   "tier": "common",
+   "airline": "DAL",
+   "type": "BCS3",
+   "w": 3
+  },
+  {
+   "tier": "common",
+   "airline": "DAL",
+   "type": "A320",
+   "w": 3
+  },
+  {
+   "tier": "common",
+   "airline": "DAL",
+   "type": "B712",
+   "w": 3
+  },
+  {
+   "tier": "common",
+   "airline": "DAL",
+   "type": "E75L",
+   "w": 3
+  },
+  {
+   "tier": "common",
+   "airline": "UAL",
+   "type": "B39M",
+   "w": 3
+  },
+  {
+   "tier": "common",
+   "airline": "UAL",
+   "type": "B738",
+   "w": 3
+  },
+  {
+   "tier": "common",
+   "airline": "UAL",
+   "type": "A320",
+   "w": 3
+  },
+  {
+   "tier": "common",
+   "airline": "UAL",
+   "type": "B38M",
+   "w": 3
+  },
+  {
+   "tier": "common",
+   "airline": "UAL",
+   "type": "E75L",
+   "w": 3
+  },
+  {
+   "tier": "common",
+   "airline": "UAL",
+   "type": "A319",
+   "w": 3
+  },
+  {
+   "tier": "common",
+   "airline": "SWA",
+   "type": "B737",
+   "w": 3
+  },
+  {
+   "tier": "common",
+   "airline": "SWA",
+   "type": "B38M",
+   "w": 3
+  },
+  {
+   "tier": "common",
+   "airline": "SWA",
+   "type": "B738",
+   "w": 3
+  },
+  {
+   "tier": "common",
+   "airline": "ASA",
+   "type": "B739",
+   "w": 2
+  },
+  {
+   "tier": "common",
+   "airline": "ASA",
+   "type": "B38M",
+   "w": 2
+  },
+  {
+   "tier": "common",
+   "airline": "ASA",
+   "type": "E75L",
+   "w": 2
+  },
+  {
+   "tier": "common",
+   "airline": "JBU",
+   "type": "A320",
+   "w": 2
+  },
+  {
+   "tier": "common",
+   "airline": "JBU",
+   "type": "A321",
+   "w": 2
+  },
+  {
+   "tier": "common",
+   "airline": "JBU",
+   "type": "BCS3",
+   "w": 2
+  },
+  {
+   "tier": "common",
+   "airline": "AAY",
+   "type": "A320",
+   "w": 1
+  },
+  {
+   "tier": "common",
+   "airline": "FFT",
+   "type": "A21N",
+   "w": 1
+  },
+  {
+   "tier": "common",
+   "airline": "FFT",
+   "type": "A20N",
+   "w": 1
+  },
+  {
+   "tier": "common",
+   "airline": "SCX",
+   "type": "B738",
+   "w": 1
+  },
+  {
+   "tier": "common",
+   "airline": "HAL",
+   "type": "A21N",
+   "w": 1
+  },
+  {
+   "tier": "common",
+   "airline": "ACA",
+   "type": "A320",
+   "w": 1
+  },
+  {
+   "tier": "common",
+   "airline": "ACA",
+   "type": "BCS3",
+   "w": 1
+  },
+  {
+   "tier": "common",
+   "airline": "WJA",
+   "type": "B38M",
+   "w": 1
+  },
+  {
+   "tier": "common",
+   "airline": "WJA",
+   "type": "B737",
+   "w": 1
+  },
+  {
+   "tier": "common",
+   "airline": "FDX",
+   "type": "B763",
+   "w": 1
+  },
+  {
+   "tier": "common",
+   "airline": "FDX",
+   "type": "B752",
+   "w": 1
+  },
+  {
+   "tier": "common",
+   "airline": "UPS",
+   "type": "B763",
+   "w": 1
+  },
+  {
+   "tier": "common",
+   "airline": "UPS",
+   "type": "B752",
+   "w": 1
+  },
+  {
+   "tier": "notable",
+   "airline": "UAL",
+   "type": "B789",
+   "w": 1
+  },
+  {
+   "tier": "notable",
+   "airline": "UAL",
+   "type": "B77W",
+   "w": 1
+  },
+  {
+   "tier": "notable",
+   "airline": "UAL",
+   "type": "B763",
+   "w": 1
+  },
+  {
+   "tier": "notable",
+   "airline": "DAL",
+   "type": "A359",
+   "w": 1
+  },
+  {
+   "tier": "notable",
+   "airline": "DAL",
+   "type": "A339",
+   "w": 1
+  },
+  {
+   "tier": "notable",
+   "airline": "DAL",
+   "type": "B763",
+   "w": 1
+  },
+  {
+   "tier": "notable",
+   "airline": "AAL",
+   "type": "B789",
+   "w": 1
+  },
+  {
+   "tier": "notable",
+   "airline": "AAL",
+   "type": "B77W",
+   "w": 1
+  },
+  {
+   "tier": "notable",
+   "airline": "HAL",
+   "type": "A332",
+   "w": 1
+  },
+  {
+   "tier": "notable",
+   "airline": "BAW",
+   "type": "B772",
+   "w": 1
+  },
+  {
+   "tier": "notable",
+   "airline": "BAW",
+   "type": "A35K",
+   "w": 1
+  },
+  {
+   "tier": "notable",
+   "airline": "DLH",
+   "type": "A346",
+   "w": 1
+  },
+  {
+   "tier": "notable",
+   "airline": "DLH",
+   "type": "B748",
+   "w": 1
+  },
+  {
+   "tier": "notable",
+   "airline": "AFR",
+   "type": "B77W",
+   "w": 1
+  },
+  {
+   "tier": "notable",
+   "airline": "KLM",
+   "type": "B789",
+   "w": 1
+  },
+  {
+   "tier": "notable",
+   "airline": "VIR",
+   "type": "A35K",
+   "w": 1
+  },
+  {
+   "tier": "notable",
+   "airline": "IBE",
+   "type": "A359",
+   "w": 1
+  },
+  {
+   "tier": "notable",
+   "airline": "SAS",
+   "type": "A333",
+   "w": 1
+  },
+  {
+   "tier": "notable",
+   "airline": "EIN",
+   "type": "A21N",
+   "w": 1
+  },
+  {
+   "tier": "notable",
+   "airline": "ICE",
+   "type": "B38M",
+   "w": 1
+  },
+  {
+   "tier": "notable",
+   "airline": "FIN",
+   "type": "A359",
+   "w": 1
+  },
+  {
+   "tier": "notable",
+   "airline": "LOT",
+   "type": "B789",
+   "w": 1
+  },
+  {
+   "tier": "notable",
+   "airline": "TAP",
+   "type": "A21N",
+   "w": 1
+  },
+  {
+   "tier": "notable",
+   "airline": "SWR",
+   "type": "B77W",
+   "w": 1
+  },
+  {
+   "tier": "notable",
+   "airline": "AUA",
+   "type": "B763",
+   "w": 1
+  },
+  {
+   "tier": "notable",
+   "airline": "THY",
+   "type": "B77W",
+   "w": 1
+  },
+  {
+   "tier": "notable",
+   "airline": "ITY",
+   "type": "A359",
+   "w": 1
+  },
+  {
+   "tier": "notable",
+   "airline": "UAE",
+   "type": "B77W",
+   "w": 1
+  },
+  {
+   "tier": "notable",
+   "airline": "QTR",
+   "type": "B77W",
+   "w": 1
+  },
+  {
+   "tier": "notable",
+   "airline": "ETD",
+   "type": "B789",
+   "w": 1
+  },
+  {
+   "tier": "notable",
+   "airline": "SIA",
+   "type": "A359",
+   "w": 1
+  },
+  {
+   "tier": "notable",
+   "airline": "JAL",
+   "type": "B789",
+   "w": 1
+  },
+  {
+   "tier": "notable",
+   "airline": "ANA",
+   "type": "B789",
+   "w": 1
+  },
+  {
+   "tier": "notable",
+   "airline": "CPA",
+   "type": "A35K",
+   "w": 1
+  },
+  {
+   "tier": "notable",
+   "airline": "KAL",
+   "type": "B77W",
+   "w": 1
+  },
+  {
+   "tier": "notable",
+   "airline": "EVA",
+   "type": "B77W",
+   "w": 1
+  },
+  {
+   "tier": "notable",
+   "airline": "QFA",
+   "type": "B789",
+   "w": 1
+  },
+  {
+   "tier": "notable",
+   "airline": "ANZ",
+   "type": "B789",
+   "w": 1
+  },
+  {
+   "tier": "notable",
+   "airline": "AMX",
+   "type": "B789",
+   "w": 1
+  },
+  {
+   "tier": "notable",
+   "airline": "AVA",
+   "type": "B789",
+   "w": 1
+  },
+  {
+   "tier": "notable",
+   "airline": "ETH",
+   "type": "A359",
+   "w": 1
+  },
+  {
+   "tier": "notable",
+   "airline": "RAM",
+   "type": "B789",
+   "w": 1
+  },
+  {
+   "tier": "notable",
+   "airline": "ELY",
+   "type": "B789",
+   "w": 1
+  },
+  {
+   "tier": "rare",
+   "airline": "UAE",
+   "type": "A388",
+   "w": 1
+  },
+  {
+   "tier": "rare",
+   "airline": "BAW",
+   "type": "A388",
+   "w": 1
+  },
+  {
+   "tier": "rare",
+   "airline": "DLH",
+   "type": "A388",
+   "w": 1
+  },
+  {
+   "tier": "rare",
+   "airline": "SIA",
+   "type": "A388",
+   "w": 1
+  },
+  {
+   "tier": "rare",
+   "airline": "QFA",
+   "type": "A388",
+   "w": 1
+  },
+  {
+   "tier": "rare",
+   "airline": "KAL",
+   "type": "A388",
+   "w": 1
+  },
+  {
+   "tier": "rare",
+   "airline": "DLH",
+   "type": "B748",
+   "w": 1
+  },
+  {
+   "tier": "rare",
+   "airline": "KAL",
+   "type": "B748",
+   "w": 1
+  },
+  {
+   "tier": "rare",
+   "airline": "ATN",
+   "type": "B744",
+   "w": 1
+  },
+  {
+   "tier": "rare",
+   "airline": "CLX",
+   "type": "B744",
+   "w": 1
+  },
+  {
+   "tier": "rare",
+   "scheme": "AAL/aircal-heritage",
+   "airline": "AAL",
+   "type": "B738",
+   "w": 1
+  },
+  {
+   "tier": "rare",
+   "scheme": "AAL/allegheny-heritage",
+   "airline": "AAL",
+   "type": "A321",
+   "w": 1
+  },
+  {
+   "tier": "rare",
+   "scheme": "AAL/america-west-heritage",
+   "airline": "AAL",
+   "type": "A321",
+   "w": 1
+  },
+  {
+   "tier": "rare",
+   "scheme": "AAL/american-100-america250-commemorative",
+   "airline": "AAL",
+   "type": "B738",
+   "w": 1
+  },
+  {
+   "tier": "rare",
+   "scheme": "AAL/astrojet",
+   "airline": "AAL",
+   "type": "B738",
+   "w": 1
+  },
+  {
+   "tier": "rare",
+   "scheme": "AAL/flagship",
+   "airline": "AAL",
+   "type": "B77W",
+   "w": 1
+  },
+  {
+   "tier": "rare",
+   "scheme": "AAL/medal-of-honor",
+   "airline": "AAL",
+   "type": "A321",
+   "w": 1
+  },
+  {
+   "tier": "rare",
+   "scheme": "AAL/oneworld",
+   "airline": "AAL",
+   "type": "B738",
+   "w": 1
+  },
+  {
+   "tier": "rare",
+   "scheme": "AAL/piedmont-heritage",
+   "airline": "AAL",
+   "type": "A321",
+   "w": 1
+  },
+  {
+   "tier": "rare",
+   "scheme": "AAL/psa-heritage",
+   "airline": "AAL",
+   "type": "A321",
+   "w": 1
+  },
+  {
+   "tier": "rare",
+   "scheme": "AAL/reno-air-heritage",
+   "airline": "AAL",
+   "type": "B738",
+   "w": 1
+  },
+  {
+   "tier": "rare",
+   "scheme": "AAL/stand-up-to-cancer",
+   "airline": "AAL",
+   "type": "A321",
+   "w": 1
+  },
+  {
+   "tier": "rare",
+   "scheme": "AAL/tri-color-1968",
+   "airline": "AAL",
+   "type": "B738",
+   "w": 1
+  },
+  {
+   "tier": "rare",
+   "scheme": "AAL/twa-heritage",
+   "airline": "AAL",
+   "type": "B738",
+   "w": 1
+  },
+  {
+   "tier": "rare",
+   "scheme": "AAL/us-airways-heritage",
+   "airline": "AAL",
+   "type": "A321",
+   "w": 1
+  },
+  {
+   "tier": "rare",
+   "scheme": "AAY/insomniac-edc",
+   "airline": "AAY",
+   "type": "A320",
+   "w": 1
+  },
+  {
+   "tier": "rare",
+   "scheme": "AAY/raider-nation",
+   "airline": "AAY",
+   "type": "A319",
+   "w": 1
+  },
+  {
+   "tier": "rare",
+   "scheme": "AAY/together-we-fly",
+   "airline": "AAY",
+   "type": "A320",
+   "w": 1
+  },
+  {
+   "tier": "rare",
+   "scheme": "AAY/vegas-golden-knights",
+   "airline": "AAY",
+   "type": "A319",
+   "w": 1
+  },
+  {
+   "tier": "rare",
+   "scheme": "ACA/excellence-awards-2025",
+   "airline": "ACA",
+   "type": "B789",
+   "w": 1
+  },
+  {
+   "tier": "rare",
+   "scheme": "ACA/fly-the-flag-2026",
+   "airline": "ACA",
+   "type": "A333",
+   "w": 1
+  },
+  {
+   "tier": "rare",
+   "scheme": "ACA/star-alliance",
+   "airline": "ACA",
+   "type": "A333",
+   "w": 1
+  },
+  {
+   "tier": "rare",
+   "scheme": "ACA/trans-canada-air-lines",
+   "airline": "ACA",
+   "type": "BCS3",
+   "w": 1
+  },
+  {
+   "tier": "rare",
+   "scheme": "ANA/green-jet",
+   "airline": "ANA",
+   "type": "B789",
+   "w": 1
+  },
+  {
+   "tier": "rare",
+   "scheme": "ANA/pikachu-jet",
+   "airline": "ANA",
+   "type": "B789",
+   "w": 1
+  },
+  {
+   "tier": "rare",
+   "scheme": "ANA/star-alliance",
+   "airline": "ANA",
+   "type": "B789",
+   "w": 1
+  },
+  {
+   "tier": "rare",
+   "scheme": "ASA/friendship-and-beyond-at-disneyland-resort",
+   "airline": "ASA",
+   "type": "B738",
+   "w": 1
+  },
+  {
+   "tier": "rare",
+   "scheme": "ASA/go-cougs",
+   "airline": "ASA",
+   "type": "E75L",
+   "w": 1
+  },
+  {
+   "tier": "rare",
+   "scheme": "ASA/go-dawgs",
+   "airline": "ASA",
+   "type": "E75L",
+   "w": 1
+  },
+  {
+   "tier": "rare",
+   "scheme": "ASA/honoring-those-who-serve",
+   "airline": "ASA",
+   "type": "B38M",
+   "w": 1
+  },
+  {
+   "tier": "rare",
+   "scheme": "ASA/horizon-retro",
+   "airline": "ASA",
+   "type": "E75L",
+   "w": 1
+  },
+  {
+   "tier": "rare",
+   "scheme": "ASA/mickeys-toontown-express",
+   "airline": "ASA",
+   "type": "B738",
+   "w": 1
+  },
+  {
+   "tier": "rare",
+   "scheme": "ASA/oneworld",
+   "airline": "ASA",
+   "type": "B739",
+   "w": 1
+  },
+  {
+   "tier": "rare",
+   "scheme": "ASA/our-commitment",
+   "airline": "ASA",
+   "type": "B739",
+   "w": 1
+  },
+  {
+   "tier": "rare",
+   "scheme": "ASA/seattle-kraken",
+   "airline": "ASA",
+   "type": "B39M",
+   "w": 1
+  },
+  {
+   "tier": "rare",
+   "scheme": "ASA/seattle-mariners",
+   "airline": "ASA",
+   "type": "B39M",
+   "w": 1
+  },
+  {
+   "tier": "rare",
+   "scheme": "ASA/star-wars-transport-to-the-disneyland",
+   "airline": "ASA",
+   "type": "B738",
+   "w": 1
+  },
+  {
+   "tier": "rare",
+   "scheme": "ASA/tianas-bayou-adventure-flyer",
+   "airline": "ASA",
+   "type": "B738",
+   "w": 1
+  },
+  {
+   "tier": "rare",
+   "scheme": "ASA/west-coast-wonders",
+   "airline": "ASA",
+   "type": "B39M",
+   "w": 1
+  },
+  {
+   "tier": "rare",
+   "scheme": "ASA/x-at-kw-ani",
+   "airline": "ASA",
+   "type": "B738",
+   "w": 1
+  },
+  {
+   "tier": "rare",
+   "scheme": "AVA/star-alliance",
+   "airline": "AVA",
+   "type": "A332",
+   "w": 1
+  },
+  {
+   "tier": "rare",
+   "scheme": "BAW/bea-red-square-retro",
+   "airline": "BAW",
+   "type": "A319",
+   "w": 1
+  },
+  {
+   "tier": "rare",
+   "scheme": "BTI/estonian-flag",
+   "airline": "BTI",
+   "type": "BCS3",
+   "w": 1
+  },
+  {
+   "tier": "rare",
+   "scheme": "CMP/star-alliance",
+   "airline": "CMP",
+   "type": "B738",
+   "w": 1
+  },
+  {
+   "tier": "rare",
+   "scheme": "CPA/cargo-80th-anniversary",
+   "airline": "CPA",
+   "type": "B748",
+   "w": 1
+  },
+  {
+   "tier": "rare",
+   "scheme": "CSC/panda-route-b32g6",
+   "airline": "CSC",
+   "type": "A359",
+   "w": 1
+  },
+  {
+   "tier": "rare",
+   "scheme": "CSZ/kunpeng",
+   "airline": "CSZ",
+   "type": "A359",
+   "w": 1
+  },
+  {
+   "tier": "rare",
+   "scheme": "CSZ/star-alliance",
+   "airline": "CSZ",
+   "type": "B738",
+   "w": 1
+  },
+  {
+   "tier": "rare",
+   "scheme": "CXA/un-sdg",
+   "airline": "CXA",
+   "type": "B789",
+   "w": 1
+  },
+  {
+   "tier": "rare",
+   "scheme": "DAL/delta-100-years",
+   "airline": "DAL",
+   "type": "A21N",
+   "w": 1
+  },
+  {
+   "tier": "rare",
+   "scheme": "DAL/skyteam",
+   "airline": "DAL",
+   "type": "B738",
+   "w": 1
+  },
+  {
+   "tier": "rare",
+   "scheme": "DAL/team-usa-milano-cortina-2026",
+   "airline": "DAL",
+   "type": "A359",
+   "w": 1
+  },
+  {
+   "tier": "rare",
+   "scheme": "DAL/team-usa",
+   "airline": "DAL",
+   "type": "A339",
+   "w": 1
+  },
+  {
+   "tier": "rare",
+   "scheme": "DAL/thank-you",
+   "airline": "DAL",
+   "type": "A321",
+   "w": 1
+  },
+  {
+   "tier": "rare",
+   "scheme": "DLH/100-years-xxl-crane",
+   "airline": "DLH",
+   "type": "B748",
+   "w": 1
+  },
+  {
+   "tier": "rare",
+   "scheme": "DLH/star-alliance",
+   "airline": "DLH",
+   "type": "A343",
+   "w": 1
+  },
+  {
+   "tier": "rare",
+   "scheme": "DWI/dominican-flag",
+   "airline": "DWI",
+   "type": "B38M",
+   "w": 1
+  },
+  {
+   "tier": "rare",
+   "scheme": "EZY/eurovision",
+   "airline": "EZY",
+   "type": "A320",
+   "w": 1
+  },
+  {
+   "tier": "rare",
+   "scheme": "FDX/federal-express-retro",
+   "airline": "FDX",
+   "type": "B77L",
+   "w": 1
+  },
+  {
+   "tier": "rare",
+   "scheme": "FFT/americas-green-airline",
+   "airline": "FFT",
+   "type": "A21N",
+   "w": 1
+  },
+  {
+   "tier": "rare",
+   "scheme": "HAL/moana-live-action",
+   "airline": "HAL",
+   "type": "A21N",
+   "w": 1
+  },
+  {
+   "tier": "rare",
+   "scheme": "HAL/oneworld",
+   "airline": "HAL",
+   "type": "A332",
+   "w": 1
+  },
+  {
+   "tier": "rare",
+   "scheme": "JBU/blue-bravest",
+   "airline": "JBU",
+   "type": "A320",
+   "w": 1
+  },
+  {
+   "tier": "rare",
+   "scheme": "JBU/blue-finest",
+   "airline": "JBU",
+   "type": "A320",
+   "w": 1
+  },
+  {
+   "tier": "rare",
+   "scheme": "JBU/blue-monster",
+   "airline": "JBU",
+   "type": "A320",
+   "w": 1
+  },
+  {
+   "tier": "rare",
+   "scheme": "JBU/bluemanity",
+   "airline": "JBU",
+   "type": "A320",
+   "w": 1
+  },
+  {
+   "tier": "rare",
+   "scheme": "JBU/blueprint-ii",
+   "airline": "JBU",
+   "type": "BCS3",
+   "w": 1
+  },
+  {
+   "tier": "rare",
+   "scheme": "JBU/bluericua",
+   "airline": "JBU",
+   "type": "A320",
+   "w": 1
+  },
+  {
+   "tier": "rare",
+   "scheme": "JBU/boston-bruins",
+   "airline": "JBU",
+   "type": "A320",
+   "w": 1
+  },
+  {
+   "tier": "rare",
+   "scheme": "JBU/boston-celtics",
+   "airline": "JBU",
+   "type": "A320",
+   "w": 1
+  },
+  {
+   "tier": "rare",
+   "scheme": "JBU/dunkin",
+   "airline": "JBU",
+   "type": "A320",
+   "w": 1
+  },
+  {
+   "tier": "rare",
+   "scheme": "JBU/for-good",
+   "airline": "JBU",
+   "type": "A320",
+   "w": 1
+  },
+  {
+   "tier": "rare",
+   "scheme": "JBU/isla-del-bluencanto",
+   "airline": "JBU",
+   "type": "A320",
+   "w": 1
+  },
+  {
+   "tier": "rare",
+   "scheme": "JBU/new-york-jets",
+   "airline": "JBU",
+   "type": "A320",
+   "w": 1
+  },
+  {
+   "tier": "rare",
+   "scheme": "JBU/peacock",
+   "airline": "JBU",
+   "type": "A320",
+   "w": 1
+  },
+  {
+   "tier": "rare",
+   "scheme": "JBU/retro",
+   "airline": "JBU",
+   "type": "A320",
+   "w": 1
+  },
+  {
+   "tier": "rare",
+   "scheme": "JBU/vets-in-blue",
+   "airline": "JBU",
+   "type": "A320",
+   "w": 1
+  },
+  {
+   "tier": "rare",
+   "scheme": "JBU/wicked-blue",
+   "airline": "JBU",
+   "type": "A320",
+   "w": 1
+  },
+  {
+   "tier": "rare",
+   "scheme": "KLM/skyteam",
+   "airline": "KLM",
+   "type": "B77W",
+   "w": 1
+  },
+  {
+   "tier": "rare",
+   "scheme": "KMM/visit-malta",
+   "airline": "KMM",
+   "type": "A20N",
+   "w": 1
+  },
+  {
+   "tier": "rare",
+   "scheme": "NCR/30-years",
+   "airline": "NCR",
+   "type": "B744",
+   "w": 1
+  },
+  {
+   "tier": "rare",
+   "scheme": "SAS/80th-anniversary",
+   "airline": "SAS",
+   "type": "A333",
+   "w": 1
+  },
+  {
+   "tier": "rare",
+   "scheme": "SCX/gophers",
+   "airline": "SCX",
+   "type": "B738",
+   "w": 1
+  },
+  {
+   "tier": "rare",
+   "scheme": "SCX/retro-1994",
+   "airline": "SCX",
+   "type": "B738",
+   "w": 1
+  },
+  {
+   "tier": "rare",
+   "scheme": "SJX/airsorayama-silver",
+   "airline": "SJX",
+   "type": "A35K",
+   "w": 1
+  },
+  {
+   "tier": "rare",
+   "scheme": "SVA/welcome-to-arabia",
+   "airline": "SVA",
+   "type": "B789",
+   "w": 1
+  },
+  {
+   "tier": "rare",
+   "scheme": "SWA/arizona-one",
+   "airline": "SWA",
+   "type": "B737",
+   "w": 1
+  },
+  {
+   "tier": "rare",
+   "scheme": "SWA/california-one",
+   "airline": "SWA",
+   "type": "B738",
+   "w": 1
+  },
+  {
+   "tier": "rare",
+   "scheme": "SWA/colorado-one",
+   "airline": "SWA",
+   "type": "B738",
+   "w": 1
+  },
+  {
+   "tier": "rare",
+   "scheme": "SWA/florida-one",
+   "airline": "SWA",
+   "type": "B737",
+   "w": 1
+  },
+  {
+   "tier": "rare",
+   "scheme": "SWA/freedom-one",
+   "airline": "SWA",
+   "type": "B738",
+   "w": 1
+  },
+  {
+   "tier": "rare",
+   "scheme": "SWA/illinois-one",
+   "airline": "SWA",
+   "type": "B738",
+   "w": 1
+  },
+  {
+   "tier": "rare",
+   "scheme": "SWA/imua-one",
+   "airline": "SWA",
+   "type": "B38M",
+   "w": 1
+  },
+  {
+   "tier": "rare",
+   "scheme": "SWA/independence-one",
+   "airline": "SWA",
+   "type": "B38M",
+   "w": 1
+  },
+  {
+   "tier": "rare",
+   "scheme": "SWA/liberty-one",
+   "airline": "SWA",
+   "type": "B38M",
+   "w": 1
+  },
+  {
+   "tier": "rare",
+   "scheme": "SWA/lone-star-one",
+   "airline": "SWA",
+   "type": "B738",
+   "w": 1
+  },
+  {
+   "tier": "rare",
+   "scheme": "SWA/maryland-one",
+   "airline": "SWA",
+   "type": "B737",
+   "w": 1
+  },
+  {
+   "tier": "rare",
+   "scheme": "SWA/missouri-one",
+   "airline": "SWA",
+   "type": "B737",
+   "w": 1
+  },
+  {
+   "tier": "rare",
+   "scheme": "SWA/nevada-one",
+   "airline": "SWA",
+   "type": "B738",
+   "w": 1
+  },
+  {
+   "tier": "rare",
+   "scheme": "SWA/new-mexico-one",
+   "airline": "SWA",
+   "type": "B738",
+   "w": 1
+  },
+  {
+   "tier": "rare",
+   "scheme": "SWA/tennessee-one",
+   "airline": "SWA",
+   "type": "B738",
+   "w": 1
+  },
+  {
+   "tier": "rare",
+   "scheme": "SWA/the-herbert-d-kelleher",
+   "airline": "SWA",
+   "type": "B38M",
+   "w": 1
+  },
+  {
+   "tier": "rare",
+   "scheme": "TSC/cf-montreal",
+   "airline": "TSC",
+   "type": "A21N",
+   "w": 1
+  },
+  {
+   "tier": "rare",
+   "scheme": "UAE/nba",
+   "airline": "UAE",
+   "type": "A388",
+   "w": 1
+  },
+  {
+   "tier": "rare",
+   "scheme": "UAE/uae-flag",
+   "airline": "UAE",
+   "type": "A388",
+   "w": 1
+  },
+  {
+   "tier": "rare",
+   "scheme": "UAE/wimbledon",
+   "airline": "UAE",
+   "type": "A388",
+   "w": 1
+  },
+  {
+   "tier": "rare",
+   "scheme": "UAL/continental-skystreamer-blue-skyway-retro",
+   "airline": "UAL",
+   "type": "B739",
+   "w": 1
+  },
+  {
+   "tier": "rare",
+   "scheme": "UAL/friend-ship",
+   "airline": "UAL",
+   "type": "A320",
+   "w": 1
+  },
+  {
+   "tier": "rare",
+   "scheme": "UAL/her-art-here-california",
+   "airline": "UAL",
+   "type": "B752",
+   "w": 1
+  },
+  {
+   "tier": "rare",
+   "scheme": "UAL/her-art-here-new-york-new",
+   "airline": "UAL",
+   "type": "B752",
+   "w": 1
+  },
+  {
+   "tier": "rare",
+   "scheme": "UAL/star-alliance",
+   "airline": "UAL",
+   "type": "B738",
+   "w": 1
+  },
+  {
+   "tier": "rare",
+   "scheme": "UAL/stars-and-stripes",
+   "airline": "UAL",
+   "type": "B78X",
+   "w": 1
+  },
+  {
+   "tier": "rare",
+   "scheme": "WJA/royalton",
+   "airline": "WJA",
+   "type": "B38M",
+   "w": 1
+  },
+  {
+   "tier": "rare",
+   "scheme": "WJA/toronto-blue-jays",
+   "airline": "WJA",
+   "type": "B38M",
+   "w": 1
+  },
+  {
+   "tier": "rare",
+   "airline": "NKS",
+   "type": "A320",
+   "w": 6,
+   "scheme": "NKS/standard"
+  },
+  {
+   "tier": "rare",
+   "airline": "NKS",
+   "type": "A21N",
+   "w": 6,
+   "scheme": "NKS/standard"
+  },
+  {
+   "tier": "rare",
+   "airline": "NKS",
+   "type": "A20N",
+   "w": 6,
+   "scheme": "NKS/standard"
+  },
+  {
+   "tier": "rare",
+   "airline": "NKS",
+   "type": "A319",
+   "w": 6,
+   "scheme": "NKS/standard"
+  }
+ ],
+ "featured": {
+  "NKS": "Spirit: the owner's marketing hook; weighted up within rare"
+ },
+ "hold": {
+  "airline": "NKS",
+  "types": [
+   "A320",
+   "A21N"
+  ],
+  "scheme": "NKS/standard"
+ },
+ "hubs": {
+  "MSP": [
+   "DAL"
+  ],
+  "ATL": [
+   "DAL"
+  ],
+  "DTW": [
+   "DAL"
+  ],
+  "SLC": [
+   "DAL"
+  ],
+  "JFK": [
+   "DAL",
+   "JBU"
+  ],
+  "LGA": [
+   "DAL",
+   "AAL"
+  ],
+  "BOS": [
+   "JBU"
+  ],
+  "DFW": [
+   "AAL"
+  ],
+  "CLT": [
+   "AAL"
+  ],
+  "PHL": [
+   "AAL"
+  ],
+  "MIA": [
+   "AAL"
+  ],
+  "PHX": [
+   "AAL",
+   "SWA"
+  ],
+  "ORD": [
+   "UAL",
+   "AAL"
+  ],
+  "DEN": [
+   "UAL",
+   "SWA"
+  ],
+  "IAH": [
+   "UAL"
+  ],
+  "EWR": [
+   "UAL"
+  ],
+  "SFO": [
+   "UAL"
+  ],
+  "IAD": [
+   "UAL"
+  ],
+  "SEA": [
+   "ASA"
+  ],
+  "PDX": [
+   "ASA"
+  ],
+  "ANC": [
+   "ASA"
+  ],
+  "HNL": [
+   "HAL"
+  ],
+  "LAS": [
+   "SWA"
+  ],
+  "MDW": [
+   "SWA"
+  ],
+  "BWI": [
+   "SWA"
+  ],
+  "DAL": [
+   "SWA"
+  ],
+  "HOU": [
+   "SWA"
+  ],
+  "OAK": [
+   "SWA"
+  ],
+  "MCO": [
+   "SWA"
+  ],
+  "LAX": [
+   "UAL",
+   "DAL",
+   "AAL"
+  ]
+ }
+}

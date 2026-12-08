@@ -11,8 +11,8 @@
    ],
    "radiusM": 3368,
    "file": "field_atl.json",
-   "size": 334145,
-   "sha256": "da6baea163541ce54df35c9dc407e55cb024612eae402053499e80d2e7d22ac1"
+   "size": 352703,
+   "sha256": "6f6c27b343a15e222b03005f50e7ab1e94c4c4c4ae2d1e271129c539fe8cebc3"
   },
   {
    "code": "AUS",
@@ -22,8 +22,8 @@
    ],
    "radiusM": 3208,
    "file": "field_aus.json",
-   "size": 125713,
-   "sha256": "785c2c49a7f6105a04dbc0acca41036c0d942ab99f39425e2367fbb79a539482"
+   "size": 128996,
+   "sha256": "b8514a7c171c49484674e7a0d4ff6b5d7448bd0f89b7e43d81dae85b9d9ae2c4"
   },
   {
    "code": "BNA",
@@ -33,8 +33,8 @@
    ],
    "radiusM": 3287,
    "file": "field_bna.json",
-   "size": 172615,
-   "sha256": "3f0d49931599fa527e72e3254438b3574517b7b43462f623f02e8b2436698a71"
+   "size": 177255,
+   "sha256": "29fb251c9d103f2b8b4bb38a058887b290fdd66fa178f3ba48411fd59b9e1a4c"
   },
   {
    "code": "BOS",
@@ -44,8 +44,8 @@
    ],
    "radiusM": 2500,
    "file": "field_bos.json",
-   "size": 161196,
-   "sha256": "1d45d93849e9b247ac779a5a8f26e3eb6aaa1921162347d20da80a4165162a3f"
+   "size": 171865,
+   "sha256": "9d16f767d895bf6bddd53abb253b1abea5de93f8512d8e2f7db26ab3467596da"
   },
   {
    "code": "BWI",
@@ -55,8 +55,8 @@
    ],
    "radiusM": 2743,
    "file": "field_bwi.json",
-   "size": 114883,
-   "sha256": "0f58cb9e7d1945c097d49ac8ab8ed66153152664d2c15284f5e5a532576a29f2"
+   "size": 121617,
+   "sha256": "7bae2dbb40a6bb8c30bc90640fe0a0194ae245e3ee54cab03567b09f48befb3b"
   },
   {
    "code": "CLT",
@@ -66,8 +66,8 @@
    ],
    "radiusM": 2836,
    "file": "field_clt.json",
-   "size": 238464,
-   "sha256": "8ee0e67e7964b924dfe136e1c2913586b1a75d4e7bdf89b5c7b3ceb1f31be3ba"
+   "size": 249958,
+   "sha256": "f4fa87cefc31e40d09ecdd1b6434492455c387c7308c08eaa32fee3367a1e2e3"
   },
   {
    "code": "DCA",
@@ -77,8 +77,8 @@
    ],
    "radiusM": 1992,
    "file": "field_dca.json",
-   "size": 85265,
-   "sha256": "2e519d4c73b941a05a60e6f827c41097534a49c2323f13e502433c45d895353b"
+   "size": 91119,
+   "sha256": "055f051bedb010c68f43b039e23105bc2b3f4e12dbd16ee4ed5e061fb7de2596"
   },
   {
    "code": "DEN",
@@ -88,8 +88,8 @@
    ],
    "radiusM": 6004,
    "file": "field_den.json",
-   "size": 380765,
-   "sha256": "4d9e42305cead035226ffc3376afd8d53b368e7a3b89d3f4ad0f80aec3d7318b"
+   "size": 404125,
+   "sha256": "370e12f8f67e60b89f2c4caf75b0740e7bee12eeffd5d33e9f8db503b2e23b57"
   },
   {
    "code": "DFW",
@@ -99,8 +99,8 @@
    ],
    "radiusM": 5365,
    "file": "field_dfw.json",
-   "size": 382776,
-   "sha256": "677b879e5ab3518f9912b7be74704ea620d043a82e36167b5041db9ecee2bf1b"
+   "size": 398888,
+   "sha256": "d0c786021d0c2f5150c71246496534d3673bcb7a5e37e5bd0c7ba2e85604855a"
   },
   {
    "code": "DTW",
@@ -110,8 +110,8 @@
    ],
    "radiusM": 3615,
    "file": "field_dtw.json",
-   "size": 312402,
-   "sha256": "c704c4c21a15c3a3f1f5c1d291113f5aa6c30bd729a9715ced49601937a2d028"
+   "size": 326723,
+   "sha256": "b2a32eb27634966c3da8ff8fc8ffc33589b076ac72231ff509fa488073946775"
   },
   {
    "code": "EWR",
@@ -121,8 +121,8 @@
    ],
    "radiusM": 3016,
    "file": "field_ewr.json",
-   "size": 149701,
-   "sha256": "44fb9e75ac1d06c0be0e0046034cca87459cdfed41762834a45a0b57fd8cc8a4"
+   "size": 161499,
+   "sha256": "461c9710f20a185fd976714671b6cec8ba1d813bee5ba40018039dc7457484ad"
   },
   {
    "code": "FLL",
@@ -132,8 +132,8 @@
    ],
    "radiusM": 2609,
    "file": "field_fll.json",
-   "size": 139881,
-   "sha256": "93b6638fa079156da5f133bdff70f51bff9ee9fcb34d464503be1817ee48b874"
+   "size": 145922,
+   "sha256": "a6a2cf9878cb96073278b02c41a96b5237a666637790d22a8bf9ce68707391b2"
   },
   {
    "code": "HNL",
@@ -143,8 +143,8 @@
    ],
    "radiusM": 4006,
    "file": "field_hnl.json",
-   "size": 211220,
-   "sha256": "4713d61deb36924bbcd94bbfb67c23b99665eb2abc488a65ead7ed75d8542d0a"
+   "size": 218498,
+   "sha256": "9f6521a9b4aa89380279990d261749e99f136c9282790bda3181695f085e3621"
   },
   {
    "code": "IAD",
@@ -154,8 +154,8 @@
    ],
    "radiusM": 4192,
    "file": "field_iad.json",
-   "size": 242361,
-   "sha256": "3c0f9531c00acde6587916916d6ed7a074328f0b4399fc4f05cdea0c67cf2a05"
+   "size": 251222,
+   "sha256": "439f9cadfe1abff71f35da7141f2043aedfe27d5dd72713fca08f313925c2156"
   },
   {
    "code": "IAH",
@@ -165,8 +165,8 @@
    ],
    "radiusM": 4630,
    "file": "field_iah.json",
-   "size": 300701,
-   "sha256": "390d7791734f12e251075f2f9dfd27b61efcfeffe275ea3920691cfc57998a12"
+   "size": 309891,
+   "sha256": "d71618819f25bf94eb21cbe8cbe8fba5756ba81587f31cd43f975f40d9225673"
   },
   {
    "code": "JFK",
@@ -176,8 +176,8 @@
    ],
    "radiusM": 4310,
    "file": "field_jfk.json",
-   "size": 231486,
-   "sha256": "e7cef3e03e7df3accc7cbec1862e9a658c4c92d56d066bb72b1d79f792eac7f9"
+   "size": 245329,
+   "sha256": "ba7b3ce07f88ef9b5bda8faa12a26b49414bdf36808738baec37a19271a2da62"
   },
   {
    "code": "LAS",
@@ -187,8 +187,8 @@
    ],
    "radiusM": 3767,
    "file": "field_las.json",
-   "size": 249225,
-   "sha256": "113d9fe931983e99e2280c24df6cdd31f3ed323fc14c610be4832b40afecfaf5"
+   "size": 259640,
+   "sha256": "d7b63860d129b7b91ce3c8eeed5b2223f02e75c01d5c988d1c97f91594069075"
   },
   {
    "code": "LAX",
@@ -198,8 +198,8 @@
    ],
    "radiusM": 3505,
    "file": "field_lax.json",
-   "size": 306793,
-   "sha256": "faba2a9cc0a7cdc149675f27c23c0a9e3add7370ccba7efd028d160c179e883e"
+   "size": 317732,
+   "sha256": "5ba2f30341e6547724e0db460981f97e4ea19a8353483d98ab1770cddb2a5483"
   },
   {
    "code": "LGA",
@@ -209,8 +209,8 @@
    ],
    "radiusM": 2225,
    "file": "field_lga.json",
-   "size": 90382,
-   "sha256": "db75ee136e738babcc5979b7e354a884571b926d80e8b2d97eb6847b9aa5365d"
+   "size": 97791,
+   "sha256": "61d3efbd6314873fc6d17927f1c7093612deebb79663d23c51eece71d8385145"
   },
   {
    "code": "MCO",
@@ -220,8 +220,8 @@
    ],
    "radiusM": 3695,
    "file": "field_mco.json",
-   "size": 241337,
-   "sha256": "f41415cb51db9d04ad9957da4790a4d081d2d723539a387d30c143c0f88165eb"
+   "size": 253291,
+   "sha256": "05e09067da191d7b43ecb71c9a2e8f510a51a12f881e2ac788b5ff0315512cb7"
   },
   {
    "code": "MDW",
@@ -231,8 +231,8 @@
    ],
    "radiusM": 1879,
    "file": "field_mdw.json",
-   "size": 304429,
-   "sha256": "eafdcf7ecbd5380f789505133ef1825687aeb0f1dbbd7cfcf580c67fdd15c82c"
+   "size": 308276,
+   "sha256": "e28cd639d2ba677a154ee7b24ba94a31845b22a5e9499cce8f357539c62c3023"
   },
   {
    "code": "MIA",
@@ -242,8 +242,8 @@
    ],
    "radiusM": 3548,
    "file": "field_mia.json",
-   "size": 265094,
-   "sha256": "d0c3ff62b02ca6f70c56edbdc6ef321fb4aa0ee1ab614deb46f2dcaff79ead23"
+   "size": 278302,
+   "sha256": "0cbfd1744a630595ba15f7451f5ee99c3a0ab7f2bb530851dc82693c164c5e4d"
   },
   {
    "code": "MSP",
@@ -253,8 +253,8 @@
    ],
    "radiusM": 3007,
    "file": "field_msp.json",
-   "size": 288679,
-   "sha256": "17f9cf85c49a483ac6200ba8f631718eeebb6b12d58c69c3f27443f5e7efeb42"
+   "size": 299335,
+   "sha256": "29231ff2fef35597839611bde3797f517b522c9cb841b5a1293bb9f96be2181f"
   },
   {
    "code": "ORD",
@@ -264,8 +264,8 @@
    ],
    "radiusM": 4063,
    "file": "field_ord.json",
-   "size": 535072,
-   "sha256": "4b594b71af0aa9add689c9cfde0fc231881de8396715483eeceb5106cef018b7"
+   "size": 555133,
+   "sha256": "449819bdcf30848c473af0dd7c40164342746cce7a85733e11b03cbf603938fb"
   },
   {
    "code": "PHL",
@@ -275,8 +275,8 @@
    ],
    "radiusM": 4337,
    "file": "field_phl.json",
-   "size": 223028,
-   "sha256": "84b2e1c0413f2f90658fa03f6e639005af69cda75ca4983a2d5a7c6aab677dd5"
+   "size": 233173,
+   "sha256": "edbeddc7639239c9b6084c187fd2df17466fdfc03d079d7a02851740475ab321"
   },
   {
    "code": "PHX",
@@ -286,8 +286,8 @@
    ],
    "radiusM": 2808,
    "file": "field_phx.json",
-   "size": 261988,
-   "sha256": "2c8fbdc201aeeef5f73e4d4130be3204ad4b25750b7c0b13b0fccc6a0b153d7f"
+   "size": 272109,
+   "sha256": "c750875f14e7d2a3456a394017049445b7183736c5fe5f463c5dd53c3cf0083e"
   },
   {
    "code": "SAN",
@@ -297,8 +297,8 @@
    ],
    "radiusM": 2231,
    "file": "field_san.json",
-   "size": 94208,
-   "sha256": "dce41687253d4e2c6efce9c7951cdb0ec7a126a09652e83dcf707eda7edc4103"
+   "size": 99427,
+   "sha256": "02244628a8c1548b725a4a4e828aee39f2e67b2d7626fb446d399daaf62c0cd8"
   },
   {
    "code": "SEA",
@@ -308,8 +308,8 @@
    ],
    "radiusM": 2924,
    "file": "field_sea.json",
-   "size": 158093,
-   "sha256": "ddfac803a6cd93fac34b313054366e819e079669ddd83830e89ec2c3d3f84fed"
+   "size": 172107,
+   "sha256": "68e34aef493f310916cae84396090e9ab1527c97b664e13d2cb85d6d44934dab"
   },
   {
    "code": "SFO",
@@ -319,8 +319,8 @@
    ],
    "radiusM": 2742,
    "file": "field_sfo.json",
-   "size": 228450,
-   "sha256": "5c5e9cabc4956a56f4551d19f98934928e8a2609aef6cde32322f30a8cb57c9b"
+   "size": 241448,
+   "sha256": "6a3f6e4e2b406d0194efa667ea4bed5ed9a090508612752f9c4213d32f615421"
   },
   {
    "code": "SLC",
@@ -330,8 +330,8 @@
    ],
    "radiusM": 3502,
    "file": "field_slc.json",
-   "size": 266823,
-   "sha256": "ea931501d221ccfc941f04cab2f26bd03afbfef0ebe60c44c25c5539d098be2f"
+   "size": 275234,
+   "sha256": "0ef5e63af1fa7d153faa38b8d04cef0a04f923d0ff6311f7d94d101ae356abb0"
   },
   {
    "code": "TPA",
@@ -341,8 +341,8 @@
    ],
    "radiusM": 3058,
    "file": "field_tpa.json",
-   "size": 196891,
-   "sha256": "5a2db3919ec931a372ab5d97b8ceb39472c826845b823073bf43e4f76d3cac7d"
+   "size": 202051,
+   "sha256": "20efed2eb45ee8d2d5da8f7a355b6fff05561c7155eb65aad0a18d230a26da7c"
   }
  ]
 }

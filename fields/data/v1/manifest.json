@@ -1,0 +1,348 @@
+{
+ "format": 1,
+ "date": "2026-12-08",
+ "source": "\u00a9 OpenStreetMap contributors (ODbL), OpenFreeMap",
+ "airports": [
+  {
+   "code": "ATL",
+   "origin": [
+    33.63662,
+    -84.42819
+   ],
+   "radiusM": 3368,
+   "file": "field_atl.json",
+   "size": 324076,
+   "sha256": "ea8e0b279b82b5b1e522c378e0ffac647a13db337b52c06105783874c70581e4"
+  },
+  {
+   "code": "AUS",
+   "origin": [
+    30.1941,
+    -97.66825
+   ],
+   "radiusM": 3208,
+   "file": "field_aus.json",
+   "size": 123153,
+   "sha256": "3cc80bd27b736f88c68573a4423ab746cd441edb012e1828697055f096d65c55"
+  },
+  {
+   "code": "BNA",
+   "origin": [
+    36.123888,
+    -86.6779
+   ],
+   "radiusM": 3287,
+   "file": "field_bna.json",
+   "size": 167032,
+   "sha256": "b27159a79003ec770722ee2ea44f8c7e3979a969cba812316d11e141d7d65c31"
+  },
+  {
+   "code": "BOS",
+   "origin": [
+    42.36305,
+    -71.006928
+   ],
+   "radiusM": 2500,
+   "file": "field_bos.json",
+   "size": 161196,
+   "sha256": "1d45d93849e9b247ac779a5a8f26e3eb6aaa1921162347d20da80a4165162a3f"
+  },
+  {
+   "code": "BWI",
+   "origin": [
+    39.17675,
+    -76.667233
+   ],
+   "radiusM": 2743,
+   "file": "field_bwi.json",
+   "size": 110492,
+   "sha256": "6e74d3d77b693ee4439bc1e06505ea567c835f61b1c0f9822f1f1decbcba929a"
+  },
+  {
+   "code": "CLT",
+   "origin": [
+    35.21315,
+    -80.951133
+   ],
+   "radiusM": 2836,
+   "file": "field_clt.json",
+   "size": 235200,
+   "sha256": "cf937b843f60b5af24b84147d12f54be42e2a07ec87862b19ab863362495311f"
+  },
+  {
+   "code": "DCA",
+   "origin": [
+    38.85205,
+    -77.037683
+   ],
+   "radiusM": 1992,
+   "file": "field_dca.json",
+   "size": 83656,
+   "sha256": "24d62c52811963a286610df8815e26c28a6fa7149914b55fe0e38e860571bcc4"
+  },
+  {
+   "code": "DEN",
+   "origin": [
+    39.860975,
+    -104.671917
+   ],
+   "radiusM": 6004,
+   "file": "field_den.json",
+   "size": 374145,
+   "sha256": "e5d8b71d721d0cf6182d8f620d1c170e99f809a3fd0b01b371cf5da8f8fb69ca"
+  },
+  {
+   "code": "DFW",
+   "origin": [
+    32.897114,
+    -97.036543
+   ],
+   "radiusM": 5365,
+   "file": "field_dfw.json",
+   "size": 382776,
+   "sha256": "677b879e5ab3518f9912b7be74704ea620d043a82e36167b5041db9ecee2bf1b"
+  },
+  {
+   "code": "DTW",
+   "origin": [
+    42.212192,
+    -83.352592
+   ],
+   "radiusM": 3615,
+   "file": "field_dtw.json",
+   "size": 307162,
+   "sha256": "3d652dd8d5ad3eb85c23d2053d6369de0e5e0125b70c742e589588565a90d5e3"
+  },
+  {
+   "code": "EWR",
+   "origin": [
+    40.693645,
+    -74.168612
+   ],
+   "radiusM": 3016,
+   "file": "field_ewr.json",
+   "size": 147797,
+   "sha256": "f29b4a022257c2cfda0046a23fae00b0301419bda955b90a4a7787d627039be0"
+  },
+  {
+   "code": "FLL",
+   "origin": [
+    26.071333,
+    -80.149485
+   ],
+   "radiusM": 2609,
+   "file": "field_fll.json",
+   "size": 138021,
+   "sha256": "5f1793aeed270f41a380cd8e1c5717b06a8b59e38452a6e43a6944621abf9da4"
+  },
+  {
+   "code": "HNL",
+   "origin": [
+    21.31765,
+    -157.917333
+   ],
+   "radiusM": 4006,
+   "file": "field_hnl.json",
+   "size": 208000,
+   "sha256": "afc1422971c613744270e33a3fe2679f5fed6d8174a48dc9feb82c0ac0f31fa0"
+  },
+  {
+   "code": "IAD",
+   "origin": [
+    38.947747,
+    -77.460884
+   ],
+   "radiusM": 4192,
+   "file": "field_iad.json",
+   "size": 233454,
+   "sha256": "caa68b3017041af7788a5cf77bc4bea7b7ad1dd8995777c1a575888258d4f6da"
+  },
+  {
+   "code": "IAH",
+   "origin": [
+    29.98544,
+    -95.34119
+   ],
+   "radiusM": 4630,
+   "file": "field_iah.json",
+   "size": 295377,
+   "sha256": "73251f78b06454c41914e77e6eefd77b6091240d661b86f8587d38efc9275374"
+  },
+  {
+   "code": "JFK",
+   "origin": [
+    40.6399,
+    -73.776663
+   ],
+   "radiusM": 4310,
+   "file": "field_jfk.json",
+   "size": 231486,
+   "sha256": "e7cef3e03e7df3accc7cbec1862e9a658c4c92d56d066bb72b1d79f792eac7f9"
+  },
+  {
+   "code": "LAS",
+   "origin": [
+    36.080704,
+    -115.153541
+   ],
+   "radiusM": 3767,
+   "file": "field_las.json",
+   "size": 245347,
+   "sha256": "5925aa745f1bbc8151ca641e4a53a3ceac3503f7653e403f7329d340aaa6365e"
+  },
+  {
+   "code": "LAX",
+   "origin": [
+    33.943124,
+    -118.408817
+   ],
+   "radiusM": 3505,
+   "file": "field_lax.json",
+   "size": 301487,
+   "sha256": "c81b422d25da768afe7262d4ce540d6a16fbfa92c8e4141cf77b905fea19ccc1"
+  },
+  {
+   "code": "LGA",
+   "origin": [
+    40.77725,
+    -73.8726
+   ],
+   "radiusM": 2225,
+   "file": "field_lga.json",
+   "size": 87699,
+   "sha256": "3e57e205c8498de11603753b4947472db2b6af9e74cd18ebf941f1927072951d"
+  },
+  {
+   "code": "MCO",
+   "origin": [
+    28.429188,
+    -81.306787
+   ],
+   "radiusM": 3695,
+   "file": "field_mco.json",
+   "size": 241337,
+   "sha256": "f41415cb51db9d04ad9957da4790a4d081d2d723539a387d30c143c0f88165eb"
+  },
+  {
+   "code": "MDW",
+   "origin": [
+    41.785575,
+    -87.752887
+   ],
+   "radiusM": 1879,
+   "file": "field_mdw.json",
+   "size": 303190,
+   "sha256": "761a11e440528ab73352f5df2901c0c1d7d7fd0cff59150988e0e3aa0a116f01"
+  },
+  {
+   "code": "MIA",
+   "origin": [
+    25.796163,
+    -80.289725
+   ],
+   "radiusM": 3548,
+   "file": "field_mia.json",
+   "size": 262662,
+   "sha256": "34eb031e195eea95d5bcce4db4a9f6060d4dfe2acfecc650a06ef33c0ffaa899"
+  },
+  {
+   "code": "MSP",
+   "origin": [
+    44.881925,
+    -93.221963
+   ],
+   "radiusM": 3007,
+   "file": "field_msp.json",
+   "size": 285395,
+   "sha256": "220cd6c32a4a2a865611a79964588e62d6d086f0a13c0684ffdca9f93131501c"
+  },
+  {
+   "code": "ORD",
+   "origin": [
+    41.977277,
+    -87.906946
+   ],
+   "radiusM": 4063,
+   "file": "field_ord.json",
+   "size": 530792,
+   "sha256": "4b67f34fce97281663e4040aec33d0b879fa1632735277bac64fe776eeb81dda"
+  },
+  {
+   "code": "PHL",
+   "origin": [
+    39.87385,
+    -75.2374
+   ],
+   "radiusM": 4337,
+   "file": "field_phl.json",
+   "size": 219945,
+   "sha256": "8c328253ad3232c79a56ce6435260f56a0502c37d04228af1a42baf43bbbf716"
+  },
+  {
+   "code": "PHX",
+   "origin": [
+    33.433583,
+    -112.011833
+   ],
+   "radiusM": 2808,
+   "file": "field_phx.json",
+   "size": 257104,
+   "sha256": "4259363cd9afc626c123805756c911b703f91d016b11a37cd369c6ec02dda5b7"
+  },
+  {
+   "code": "SAN",
+   "origin": [
+    32.733565,
+    -117.18968
+   ],
+   "radiusM": 2231,
+   "file": "field_san.json",
+   "size": 92862,
+   "sha256": "505dbb80618af1b878c3279e2f82bb02c45bba54551ffebfef4f323d9bf60ecc"
+  },
+  {
+   "code": "SEA",
+   "origin": [
+    47.450183,
+    -122.312333
+   ],
+   "radiusM": 2924,
+   "file": "field_sea.json",
+   "size": 156007,
+   "sha256": "0c3c97c77a90d535200a853958a4e5773fa9c31daaec098b3f8a3aeafec1ed2d"
+  },
+  {
+   "code": "SFO",
+   "origin": [
+    37.618545,
+    -122.375478
+   ],
+   "radiusM": 2742,
+   "file": "field_sfo.json",
+   "size": 228450,
+   "sha256": "5c5e9cabc4956a56f4551d19f98934928e8a2609aef6cde32322f30a8cb57c9b"
+  },
+  {
+   "code": "SLC",
+   "origin": [
+    40.789397,
+    -111.978178
+   ],
+   "radiusM": 3502,
+   "file": "field_slc.json",
+   "size": 266823,
+   "sha256": "ea931501d221ccfc941f04cab2f26bd03afbfef0ebe60c44c25c5539d098be2f"
+  },
+  {
+   "code": "TPA",
+   "origin": [
+    27.974867,
+    -82.5319
+   ],
+   "radiusM": 3058,
+   "file": "field_tpa.json",
+   "size": 196891,
+   "sha256": "5a2db3919ec931a372ab5d97b8ceb39472c826845b823073bf43e4f76d3cac7d"
+  }
+ ]
+}

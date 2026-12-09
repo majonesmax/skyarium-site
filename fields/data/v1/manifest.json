@@ -44,8 +44,8 @@
    ],
    "radiusM": 2500,
    "file": "field_bos.json",
-   "size": 171865,
-   "sha256": "9d16f767d895bf6bddd53abb253b1abea5de93f8512d8e2f7db26ab3467596da"
+   "size": 176857,
+   "sha256": "fb508d28caa969d5ba7978a465e22f632c5911e04c466064f008094535fbdd11"
   },
   {
    "code": "BWI",
@@ -99,8 +99,8 @@
    ],
    "radiusM": 5365,
    "file": "field_dfw.json",
-   "size": 398888,
-   "sha256": "d0c786021d0c2f5150c71246496534d3673bcb7a5e37e5bd0c7ba2e85604855a"
+   "size": 406663,
+   "sha256": "a809babe71ccbc4373a61625951a46a97b836c98455f9321a8ebf2b90febb3f0"
   },
   {
    "code": "DTW",
@@ -176,8 +176,8 @@
    ],
    "radiusM": 4310,
    "file": "field_jfk.json",
-   "size": 245329,
-   "sha256": "ba7b3ce07f88ef9b5bda8faa12a26b49414bdf36808738baec37a19271a2da62"
+   "size": 249272,
+   "sha256": "5b3123a60a0cd00234520d760de762272affe170f1fe5828c5256ee348731dc9"
   },
   {
    "code": "LAS",
@@ -220,8 +220,8 @@
    ],
    "radiusM": 3695,
    "file": "field_mco.json",
-   "size": 253291,
-   "sha256": "05e09067da191d7b43ecb71c9a2e8f510a51a12f881e2ac788b5ff0315512cb7"
+   "size": 257676,
+   "sha256": "bb9d52cf9847cd56bc556bf477dcf4dcc4193035c2073bfe97c7c5e36190eae4"
   },
   {
    "code": "MDW",
@@ -319,8 +319,8 @@
    ],
    "radiusM": 2742,
    "file": "field_sfo.json",
-   "size": 241448,
-   "sha256": "6a3f6e4e2b406d0194efa667ea4bed5ed9a090508612752f9c4213d32f615421"
+   "size": 244186,
+   "sha256": "7ea0c5340da99b697cd48db9ccd9fb2c6b76bc7342dc0e5ca410818e4ee6bc34"
   },
   {
    "code": "SLC",
@@ -330,8 +330,8 @@
    ],
    "radiusM": 3502,
    "file": "field_slc.json",
-   "size": 275234,
-   "sha256": "0ef5e63af1fa7d153faa38b8d04cef0a04f923d0ff6311f7d94d101ae356abb0"
+   "size": 277959,
+   "sha256": "11e645283f2f3601bfa95a1854a8cb5f21f3d8df5c0c0d1b1a74618974d52a2a"
   },
   {
    "code": "TPA",
@@ -341,8 +341,8 @@
    ],
    "radiusM": 3058,
    "file": "field_tpa.json",
-   "size": 202051,
-   "sha256": "20efed2eb45ee8d2d5da8f7a355b6fff05561c7155eb65aad0a18d230a26da7c"
+   "size": 204083,
+   "sha256": "b023bfa0a3dda88a53ff3f1b12ec875aa936a9172990f0acb2e538595797d4ec"
   }
  ]
 }

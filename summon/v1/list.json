@@ -6,118 +6,118 @@
   5
  ],
  "tiers": {
-  "common": 0.8,
-  "notable": 0.15,
-  "rare": 0.05
+  "common": 0.35,
+  "notable": 0.5,
+  "rare": 0.15
  },
  "planes": [
   {
    "tier": "common",
    "airline": "AAL",
    "type": "A321",
-   "w": 3
+   "w": 2
   },
   {
    "tier": "common",
    "airline": "AAL",
    "type": "B738",
-   "w": 3
+   "w": 2
   },
   {
    "tier": "common",
    "airline": "AAL",
    "type": "A319",
-   "w": 3
+   "w": 2
   },
   {
    "tier": "common",
    "airline": "AAL",
    "type": "B38M",
-   "w": 3
+   "w": 2
   },
   {
    "tier": "common",
    "airline": "AAL",
    "type": "A21N",
-   "w": 3
+   "w": 2
   },
   {
    "tier": "common",
    "airline": "AAL",
    "type": "E75L",
-   "w": 3
+   "w": 2
   },
   {
    "tier": "common",
    "airline": "DAL",
    "type": "A321",
-   "w": 3
+   "w": 2
   },
   {
    "tier": "common",
    "airline": "DAL",
    "type": "B739",
-   "w": 3
+   "w": 2
   },
   {
    "tier": "common",
    "airline": "DAL",
    "type": "BCS3",
-   "w": 3
+   "w": 2
   },
   {
    "tier": "common",
    "airline": "DAL",
    "type": "A320",
-   "w": 3
+   "w": 2
   },
   {
    "tier": "common",
    "airline": "DAL",
    "type": "B712",
-   "w": 3
+   "w": 2
   },
   {
    "tier": "common",
    "airline": "DAL",
    "type": "E75L",
-   "w": 3
+   "w": 2
   },
   {
    "tier": "common",
    "airline": "UAL",
    "type": "B39M",
-   "w": 3
+   "w": 2
   },
   {
    "tier": "common",
    "airline": "UAL",
    "type": "B738",
-   "w": 3
+   "w": 2
   },
   {
    "tier": "common",
    "airline": "UAL",
    "type": "A320",
-   "w": 3
+   "w": 2
   },
   {
    "tier": "common",
    "airline": "UAL",
    "type": "B38M",
-   "w": 3
+   "w": 2
   },
   {
    "tier": "common",
    "airline": "UAL",
    "type": "E75L",
-   "w": 3
+   "w": 2
   },
   {
    "tier": "common",
    "airline": "UAL",
    "type": "A319",
-   "w": 3
+   "w": 2
   },
   {
    "tier": "common",
@@ -315,7 +315,7 @@
    "tier": "notable",
    "airline": "BAW",
    "type": "A35K",
-   "w": 1
+   "w": 2
   },
   {
    "tier": "notable",
@@ -327,25 +327,25 @@
    "tier": "notable",
    "airline": "DLH",
    "type": "B748",
-   "w": 1
+   "w": 2
   },
   {
    "tier": "notable",
    "airline": "AFR",
    "type": "B77W",
-   "w": 1
+   "w": 2
   },
   {
    "tier": "notable",
    "airline": "KLM",
    "type": "B789",
-   "w": 1
+   "w": 2
   },
   {
    "tier": "notable",
    "airline": "VIR",
    "type": "A35K",
-   "w": 1
+   "w": 2
   },
   {
    "tier": "notable",
@@ -357,25 +357,25 @@
    "tier": "notable",
    "airline": "SAS",
    "type": "A333",
-   "w": 1
+   "w": 2
   },
   {
    "tier": "notable",
    "airline": "EIN",
    "type": "A21N",
-   "w": 1
+   "w": 2
   },
   {
    "tier": "notable",
    "airline": "ICE",
    "type": "B38M",
-   "w": 1
+   "w": 2
   },
   {
    "tier": "notable",
    "airline": "FIN",
    "type": "A359",
-   "w": 1
+   "w": 2
   },
   {
    "tier": "notable",
@@ -387,13 +387,13 @@
    "tier": "notable",
    "airline": "TAP",
    "type": "A21N",
-   "w": 1
+   "w": 2
   },
   {
    "tier": "notable",
    "airline": "SWR",
    "type": "B77W",
-   "w": 1
+   "w": 2
   },
   {
    "tier": "notable",
@@ -1394,6 +1394,36 @@
    "type": "A319",
    "w": 6,
    "scheme": "NKS/standard"
+  },
+  {
+   "tier": "notable",
+   "airline": "FDX",
+   "type": "B77L",
+   "w": 2
+  },
+  {
+   "tier": "notable",
+   "airline": "FDX",
+   "type": "B763",
+   "w": 2
+  },
+  {
+   "tier": "notable",
+   "airline": "UPS",
+   "type": "B763",
+   "w": 2
+  },
+  {
+   "tier": "notable",
+   "airline": "ATN",
+   "type": "B744",
+   "w": 2
+  },
+  {
+   "tier": "notable",
+   "airline": "CLX",
+   "type": "B744",
+   "w": 2
   }
  ],
  "featured": {

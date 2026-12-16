@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Skyarium in your browser: MSP and LAX live in 3D</title>
+<meta name="description" content="Two airports in 3D with real flights landing and taking off right now. Nothing to install.">
+<link rel="canonical" href="https://skyarium.app/live/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Skyarium">
+<meta property="og:title" content="Skyarium in your browser: MSP and LAX live in 3D">
+<meta property="og:description" content="Two airports in 3D with real flights landing and taking off right now. Nothing to install.">
+<meta property="og:url" content="https://skyarium.app/live/">
+<meta property="og:image" content="https://skyarium.app/live/griffith.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="apple-itunes-app" content="app-id=6826740904">
+<meta name="theme-color" content="#1b1838">
+<link rel="icon" href="../assets/favicon-64.png">
+<link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,650&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  /* The main page's dusk. */
+  :root {
+    --night: #121430;
+    --deep: #1b1838;
+    --glow: #f7c98b;
+    --ink: #f3ede4;
+    --muted: #b9b2c6;
+    --line: rgba(243, 237, 228, 0.12);
+    --card: rgba(255, 255, 255, 0.045);
+    color-scheme: dark;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: linear-gradient(180deg, #121430 0%, #1b1838 40%, #2a2350 100%) fixed; color: var(--ink);
+    font: 17px/1.6 Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; -webkit-font-smoothing: antialiased; }
+  a { color: var(--glow); }
+  img { height: auto; max-width: 100%; display: block; }
+  h1, h2 { font-family: Fraunces, Georgia, serif; font-weight: 650; line-height: 1.15; margin: 0; }
+  .wrap { max-width: 1080px; margin: 0 auto; padding: 0 24px; }
+  .top { padding: 22px 24px; }
+  .top a { color: var(--muted); text-decoration: none; font-weight: 500; display: inline-flex; align-items: center; gap: 10px; }
+  .top a:hover { color: var(--ink); }
+  .top img { width: 32px; border-radius: 8px; }
+  header { padding: 40px 24px 44px; }
+  h1 { font-size: clamp(34px, 5vw, 52px); }
+  .lede { color: var(--muted); font-size: 19px; max-width: 640px; margin: 16px 0 0; }
+  .airports { display: grid; grid-template-columns: 1fr 1fr; gap: 28px; margin-top: 32px; padding-bottom: 56px; }
+  .airport { background: var(--card); border: 1px solid var(--line); border-radius: 20px; overflow: hidden;
+    display: flex; flex-direction: column; text-decoration: none; color: inherit; transition: transform .2s, border-color .2s; }
+  .airport:hover { transform: translateY(-3px); border-color: rgba(247, 201, 139, 0.45); }
+  .airport .pics { display: grid; gap: 2px; aspect-ratio: 16 / 10; }
+  .airport .pics.two { grid-template-columns: 1fr 1fr; }
+  .airport .pics img { width: 100%; height: 100%; object-fit: cover; }
+  .airport .body { padding: 22px 24px 24px; display: flex; flex-direction: column; flex: 1; }
+  .airport .code { font-size: 13px; letter-spacing: .12em; color: var(--glow); font-weight: 600; }
+  .airport h2 { font-size: 28px; margin: 4px 0 10px; }
+  .airport p { margin: 0 0 18px; color: var(--muted); }
+  .airport .go { margin-top: auto; font-weight: 600; color: var(--glow); }
+  .note { padding-top: 8px; padding-bottom: 8px; color: var(--muted); }
+  .note p { margin: 0 0 16px; max-width: 640px; }
+  footer { padding: 32px 0 48px; color: var(--muted); font-size: 14px; }
+  footer a { color: var(--muted); }
+  @media (max-width: 760px) { .airports { grid-template-columns: 1fr; } }
+</style>
+</head>
+<body>
+<div class="wrap top"><a href="../"><img src="../assets/icon-256.png" alt="" width="32" height="32">Skyarium</a></div>
+
+<header class="wrap">
+  <h1>Two airports live in your browser</h1>
+  <p class="lede">Skyarium has a web version too. Pick an airport and watch real flights land and take off right now in 3D. Nothing to install.</p>
+</header>
+
+<main class="wrap airports">
+  <a class="airport" href="https://msp.skyarium.app/">
+    <div class="pics two"><img src="cargo.jpg" width="1200" height="604" alt="Dusk at the Cargo Road viewing area at MSP">
+      <img src="msp.jpg" width="1200" height="604" alt="MSP at dusk from the Blue Concourse deck with Delta and SkyWest jets at their gates"></div>
+    <div class="body">
+      <div class="code">MSP</div>
+      <h2>Minneapolis–Saint Paul</h2>
+      <p>Stand at the Cargo Road viewing area or up on the old Blue Concourse observation deck in Terminal 1.</p>
+      <span class="go">Open MSP →</span>
+    </div>
+  </a>
+  <a class="airport" href="https://lax.skyarium.app/">
+    <div class="pics two">
+      <img src="lax.jpg" width="1200" height="604" alt="Dusk at 9149 Sepulveda under the LAX approach with palms and the shops across the street">
+      <img src="griffith.jpg" width="1200" height="604" alt="The Los Angeles basin lit up at dusk from Griffith Observatory with planes lined up toward LAX">
+    </div>
+    <div class="body">
+      <div class="code">LAX</div>
+      <h2>Los Angeles</h2>
+      <p>Stand right under the 24R approach at 9149 Sepulveda or look out over the whole basin from Griffith Observatory.</p>
+      <span class="go">Open LAX →</span>
+    </div>
+  </a>
+</main>
+
+<section class="wrap note">
+  <p>It runs best on a computer or a recent phone. The iPhone app goes anywhere in the world. Even your own backyard.</p>
+  <p><a href="https://apps.apple.com/us/app/skyarium/id6826740904"><img src="../assets/app-store-badge.svg" alt="Download on the App Store" width="150" height="50"></a></p>
+</section>
+
+<footer class="wrap"><a href="../">Skyarium</a> · <a href="../support.html">Support</a> · <a href="../privacy.html">Privacy</a></footer>
+</body>
+</html>

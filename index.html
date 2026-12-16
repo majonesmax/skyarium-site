@@ -153,11 +153,14 @@
   .pass img { display: block; width: 100%; }
 
   /* Free */
-  .ghosts { text-align: center; }
-  .ghosts .lead { margin: 0 auto; }
-  .ghosts .links { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px 28px; margin: 22px 0 0; }
-  .ghosts .links a { color: var(--glow); font-weight: 600; text-decoration: none; }
-  .ghosts .links a:hover { text-decoration: underline; }
+  .ghosts, .browser { text-align: center; }
+  .ghosts .lead, .browser .lead { margin: 0 auto; }
+  .browser .shots { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; margin: 34px 0 0; }
+  .browser .shots img { width: 100%; aspect-ratio: 16 / 10; object-fit: cover; border-radius: 14px; border: 1px solid var(--line); }
+  @media (max-width: 760px) { .browser .shots { grid-template-columns: 1fr 1fr; } }
+  .ghosts .links, .browser .links { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px 28px; margin: 22px 0 0; }
+  .ghosts .links a, .browser .links a { color: var(--glow); font-weight: 600; text-decoration: none; }
+  .ghosts .links a:hover, .browser .links a:hover { text-decoration: underline; }
   .free { text-align: center; background: linear-gradient(180deg, transparent, #241d40 40%, transparent); }
   .free .lead { margin: 0 auto; }
 
@@ -266,6 +269,23 @@
              autoplay muted loop playsinline preload="metadata"
              aria-label="Skyarium's Wall at Heathrow at dusk: following a Boeing 777 climbing out, the arrivals board, a 787 on final, and the list of nearby flights"></video>
     </div>
+  </div>
+</section>
+
+<section class="browser" id="live">
+  <div class="wrap">
+    <div class="eyebrow">In your browser</div>
+    <h2>Two airports live on the web</h2>
+    <p class="lead">No iPhone handy? Watch MSP or LAX in 3D right in your browser. Real flights land and take off
+      as you watch. Stand at Cargo Road or up on the old Blue Concourse deck at MSP. At LAX stand under the approach by
+      In-N-Out or look out from Griffith Observatory.</p>
+    <a class="shots" href="live/" aria-label="Pick an airport">
+      <img src="live/cargo.jpg" width="1200" height="604" loading="lazy" alt="Dusk at the Cargo Road viewing area at MSP">
+      <img src="live/msp.jpg" width="1200" height="604" loading="lazy" alt="MSP at dusk from the Blue Concourse deck">
+      <img src="live/lax.jpg" width="1200" height="604" loading="lazy" alt="Dusk under the LAX approach at 9149 Sepulveda">
+      <img src="live/griffith.jpg" width="1200" height="604" loading="lazy" alt="The Los Angeles basin at dusk from Griffith Observatory">
+    </a>
+    <p class="links"><a href="live/">Pick an airport →</a></p>
   </div>
 </section>
 

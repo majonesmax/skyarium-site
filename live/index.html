@@ -3,13 +3,13 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Skyarium in your browser: MSP and LAX live in 3D</title>
-<meta name="description" content="Two airports in 3D with real flights landing and taking off right now. Nothing to install.">
+<title>Skyarium Web: two live airports in full 3D</title>
+<meta name="description" content="Two live airports in full 3D. Watch real traffic land and take off right in your browser. Nothing to install.">
 <link rel="canonical" href="https://skyarium.app/live/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Skyarium">
-<meta property="og:title" content="Skyarium in your browser: MSP and LAX live in 3D">
-<meta property="og:description" content="Two airports in 3D with real flights landing and taking off right now. Nothing to install.">
+<meta property="og:title" content="Skyarium Web: two live airports in full 3D">
+<meta property="og:description" content="Two live airports in full 3D. Watch real traffic land and take off right in your browser. Nothing to install.">
 <meta property="og:url" content="https://skyarium.app/live/">
 <meta property="og:image" content="https://skyarium.app/live/griffith.jpg">
 <meta name="twitter:card" content="summary_large_image">
@@ -60,6 +60,14 @@
   .airport .go { margin-top: auto; font-weight: 600; color: var(--glow); }
   .note { padding-top: 8px; padding-bottom: 8px; color: var(--muted); }
   .note p { margin: 0 0 16px; max-width: 640px; }
+  .why { padding-top: 24px; padding-bottom: 24px; border-top: 1px solid var(--line); }
+  .why h2 { font-size: 30px; margin-bottom: 14px; }
+  .why > p { margin: 0 0 16px; max-width: 680px; color: var(--muted); }
+  .points { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; margin: 28px 0 8px; }
+  .points div { background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 20px 22px; }
+  .points h3 { font-size: 17px; margin: 0 0 6px; color: var(--ink); font-weight: 600; }
+  .points p { margin: 0; color: var(--muted); font-size: 15.5px; }
+  @media (max-width: 760px) { .points { grid-template-columns: 1fr; } }
   footer { padding: 32px 0 48px; color: var(--muted); font-size: 14px; }
   footer a { color: var(--muted); }
   @media (max-width: 760px) { .airports { grid-template-columns: 1fr; } }
@@ -69,8 +77,8 @@
 <div class="wrap top"><a href="../"><img src="../assets/icon-256.png" alt="" width="32" height="32">Skyarium</a></div>
 
 <header class="wrap">
-  <h1>Two airports live in your browser</h1>
-  <p class="lede">Skyarium has a web version too. Pick an airport and watch real flights land and take off right now in 3D. Nothing to install.</p>
+  <h1>Two live airports in full 3D</h1>
+  <p class="lede">Pick a spot and watch live traffic land and take off right in your browser. Nothing to install.</p>
 </header>
 
 <main class="wrap airports">
@@ -98,8 +106,19 @@
   </a>
 </main>
 
+<section class="wrap why">
+  <h2>Why it's on the web</h2>
+  <p>The Skyarium iOS app is built to stay light and fast and easy on your battery. Under the hood it keeps track of a 3D world but draws it flat. You can leave it running all day on your phone.</p>
+  <p>Skyarium Web takes the same live data and lets it loose in a richer 3D world. It asks more of your device and works best on a desktop or laptop. Recent phones can run it too.</p>
+  <div class="points">
+    <div><h3>Live traffic in full 3D</h3><p>Watch arrivals and departures cross the threshold in real time. Each one wears the livery it flies today.</p></div>
+    <div><h3>Two staged airports</h3><p>Each one is built around famous spotting places and loads in a single tab.</p></div>
+    <div><h3>Runs anywhere</h3><p>No App Store, no download and no iOS device needed.</p></div>
+  </div>
+</section>
+
 <section class="wrap note">
-  <p>It runs best on a computer or a recent phone. The iPhone app goes anywhere in the world. Even your own backyard.</p>
+  <p>Want it in your pocket? The iPhone app goes anywhere in the world. Even your own backyard.</p>
   <p><a href="https://apps.apple.com/us/app/skyarium/id6826740904"><img src="../assets/app-store-badge.svg" alt="Download on the App Store" width="150" height="50"></a></p>
 </section>
 

@@ -1,6 +1,6 @@
 {
  "format": 1,
- "date": "2026-12-08",
+ "date": "2026-12-18",
  "source": "\u00a9 OpenStreetMap contributors (ODbL), OpenFreeMap",
  "airports": [
   {
@@ -134,6 +134,17 @@
    "file": "field_fll.json",
    "size": 145922,
    "sha256": "a6a2cf9878cb96073278b02c41a96b5237a666637790d22a8bf9ce68707391b2"
+  },
+  {
+   "code": "FRA",
+   "origin": [
+    50.032605,
+    8.540669
+   ],
+   "radiusM": 4710,
+   "file": "field_fra.json",
+   "size": 447611,
+   "sha256": "98ad64a1539cbc8e93d400599f6827a3d9c3ff4ab918c09aba9afa42d690b955"
   },
   {
    "code": "HNL",
@@ -343,6 +354,17 @@
    "file": "field_tpa.json",
    "size": 204083,
    "sha256": "b023bfa0a3dda88a53ff3f1b12ec875aa936a9172990f0acb2e538595797d4ec"
+  },
+  {
+   "code": "YYZ",
+   "origin": [
+    43.675742,
+    -79.627327
+   ],
+   "radiusM": 3752,
+   "file": "field_yyz.json",
+   "size": 287297,
+   "sha256": "289dc9326d13f7edfa4dac53ce467bd271f3940e24031961cce8595ce5e40ba2"
   }
  ]
 }

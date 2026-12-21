@@ -61,11 +61,11 @@
 
   <main>
     <h1>Privacy</h1>
-    <p class="updated">For Skyarium and Skyarium Spotter · last updated December 5, 2026</p>
+    <p class="updated">For Skyarium and Skyarium Spotter · last updated December 19, 2026</p>
 
     <div class="summary">
-      <p>There's no account, no ads, no analytics and no tracking. We don't collect anything about you.
-      Your Logbook and settings stay on your iPhone. To show what's flying the app asks public flight and weather services about a point on the map. That point is the place you're watching. Nothing that identifies you is sent.</p>
+      <p>There's no account, no ads and no tracking. We don't collect anything that identifies you.
+      Your Logbook and settings stay on your iPhone. To show what's flying the app asks public flight and weather services about a point on the map. That point is the place you're watching. Nothing that identifies you is sent. The app also counts how often it's opened, with a random code that changes every month.</p>
     </div>
 
     <h2>Your location</h2>
@@ -94,11 +94,22 @@
       <tr><td>Amazon Web Services (Terrarium elevation tiles)</td><td>The shape of the land on the horizon</td><td>Map tiles around the place you're watching</td></tr>
       <tr><td>OpenFreeMap (OpenStreetMap map tiles)</td><td>Where the water is: coastlines, harbors and lakes near you; and, if you turn on nearby buildings, the buildings around you</td><td>Map tiles around the place you're watching</td></tr>
       <tr><td>Apple Maps</td><td>Searching for a place to watch from and a chosen place's time zone</td><td>What you type in the search or the chosen place's position</td></tr>
+      <tr><td>ping-skyarium.pirateradio.dev (Cloudflare)</td><td>Counting how many people open the app</td><td>The app's name and version, App Store or TestFlight, and a random code that changes every month</td></tr>
     </table>
     </div>
     <p>These are public services with their own privacy practices. Like any website, they see your
     internet address when the app asks them something. The app doesn't send them your name, email,
     contacts, device identifiers or anything else about you.</p>
+
+    <h2>Counting app opens</h2>
+    <p>When you open the app it tells our counter, at most once an hour. It sends which app it is and its version number.
+    It says whether the app came from the App Store or TestFlight. It also sends a random code that your iPhone makes and
+    replaces at the start of each month. The code isn't tied to you, your iPhone or your Apple account. A new code each
+    month means we can't follow anyone over time. Nothing else is sent. That means no location, no planes and no details
+    about your device. The counter is a small program we run on Cloudflare. It keeps those things and the date. It
+    doesn't keep your internet address or anything else. We only look at totals, like how many people opened the app
+    today or this month. The counts are deleted after 13 months. You can turn this off in Settings with Count app opens.
+    Then nothing is sent.</p>
 
     <h2>On your phone only</h2>
     <ul>
@@ -129,7 +140,7 @@
 
     <h2>This website</h2>
     <p>skyarium.app counts visits with Cloudflare Web Analytics. It uses no cookies and keeps nothing about you. The app
-    itself has no analytics.</p>
+    counts its own opens as described above.</p>
 
     <h2>Children</h2>
     <p>The app doesn't collect personal information from anyone, children included.</p>

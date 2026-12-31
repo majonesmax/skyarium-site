@@ -3,6 +3,28 @@
  "date": "2026-12-30",
  "sets": [
   {
+   "code": "ABITA_MYSTERY_HOUSE",
+   "origin": [
+    30.4774,
+    -90.0362
+   ],
+   "radiusM": 800,
+   "file": "stage_abita_mystery_house.json",
+   "size": 19140,
+   "sha256": "e9b49f5c20ca234834c24a400713af3acc2927736c121bfaec5928f9df18a342"
+  },
+  {
+   "code": "ALBERT_THE_BULL",
+   "origin": [
+    41.7114,
+    -94.927
+   ],
+   "radiusM": 800,
+   "file": "stage_albert_the_bull.json",
+   "size": 15114,
+   "sha256": "83bc86e629ba62432620cf5d8bd48f66dad82a67ebad77b3c8d2cfb3d6557fcb"
+  },
+  {
    "code": "BIG_DUCK",
    "origin": [
     40.9072,
@@ -12,6 +34,17 @@
    "file": "stage_big_duck.json",
    "size": 4474,
    "sha256": "c6a8c561f0b956de45b26204d01b2f927a4e4c7fea247391bc3a07921677db1d"
+  },
+  {
+   "code": "BISHOP_CASTLE",
+   "origin": [
+    38.0613,
+    -105.0943
+   ],
+   "radiusM": 800,
+   "file": "stage_bishop_castle.json",
+   "size": 82053,
+   "sha256": "16d821a61e860ff804db12fa17bc84f4178d57fc4b34468606014b1cbbaee6bb"
   },
   {
    "code": "BLUE_SWALLOW",
@@ -91,6 +124,17 @@
    "sha256": "9e073db6b7c580247186a3f91a5df25cc39a68b5b4b8955843907e7c5cb3bd8b"
   },
   {
+   "code": "CLOWN_MOTEL",
+   "origin": [
+    38.07204,
+    -117.23794
+   ],
+   "radiusM": 800,
+   "file": "stage_clown_motel.json",
+   "size": 90994,
+   "sha256": "e2116f31e09afc3c82129c9d0b821d7b348b8ae4562c840a0da87d3ce8bd1244"
+  },
+  {
    "code": "COFFEE_POT",
    "origin": [
     40.0233,
@@ -100,6 +144,17 @@
    "file": "stage_coffee_pot.json",
    "size": 5768,
    "sha256": "7aeb9cf346f8d01e5dd4cb96a2d68e8b73f3ca4f064954daf7faee1d3f8a33bb"
+  },
+  {
+   "code": "GARDEN_OF_EDEN",
+   "origin": [
+    39.0578,
+    -98.535
+   ],
+   "radiusM": 800,
+   "file": "stage_garden_of_eden.json",
+   "size": 28953,
+   "sha256": "3d6e4b70378e5cf7094ac4ffa5542a966927cb73fcae9d720561585a39f61bea"
   },
   {
    "code": "GOLDEN_DRILLER",
@@ -135,6 +190,39 @@
    "sha256": "813b8fdeaa0d7c3d55d85382e8c78a7c7b7763ba55e269b1da48c407946b8413"
   },
   {
+   "code": "HOLE_N_THE_ROCK",
+   "origin": [
+    38.3908,
+    -109.4545
+   ],
+   "radiusM": 800,
+   "file": "stage_hole_n_the_rock.json",
+   "size": 14825,
+   "sha256": "b8a46b8ee6c4f52cbef1a6e25a261e1c39d127992f95927c5d831c41f4809b4a"
+  },
+  {
+   "code": "IDAHO_POTATO_MUSEUM",
+   "origin": [
+    43.1895,
+    -112.3437
+   ],
+   "radiusM": 800,
+   "file": "stage_idaho_potato_museum.json",
+   "size": 27772,
+   "sha256": "3239279cdfe3257586d528e9747538fc69f94eac9ad4bddaf97b3e6616a0ba41"
+  },
+  {
+   "code": "LITTLE_ALEINN",
+   "origin": [
+    37.6468,
+    -115.7459
+   ],
+   "radiusM": 800,
+   "file": "stage_little_aleinn.json",
+   "size": 34335,
+   "sha256": "7b604d16b4354df95c0e19dd7949bdfce67cab1377f600da36ebcb0f0c0f5e73"
+  },
+  {
    "code": "LONGABERGER",
    "origin": [
     40.0628,
@@ -157,6 +245,39 @@
    "sha256": "3b987034f2736602890a6aee2212bc9de6ccbad0dc18b0778ee15d98fbdc53d3"
   },
   {
+   "code": "OATMAN",
+   "origin": [
+    35.0264,
+    -114.3839
+   ],
+   "radiusM": 800,
+   "file": "stage_oatman.json",
+   "size": 95192,
+   "sha256": "db47d25282abd944a27ad61e6d729a308ba2c7a88706c0aff401d61071bb3554"
+  },
+  {
+   "code": "PAISANO_PETE",
+   "origin": [
+    30.8929,
+    -102.8789
+   ],
+   "radiusM": 800,
+   "file": "stage_paisano_pete.json",
+   "size": 34649,
+   "sha256": "bc75d056e1f75e6efce452d3c8ae09b7f88325b644dfb11d27a8e5115eb317e0"
+  },
+  {
+   "code": "PARADISE_GARDEN",
+   "origin": [
+    34.5127,
+    -85.3166
+   ],
+   "radiusM": 800,
+   "file": "stage_paradise_garden.json",
+   "size": 34718,
+   "sha256": "b00e550ad0bb84df7adfaedf79c6153665718039454c0df3f18b9602a836eb2a"
+  },
+  {
    "code": "PEACHOID",
    "origin": [
     35.0953,
@@ -166,6 +287,28 @@
    "file": "stage_peachoid.json",
    "size": 5574,
    "sha256": "72bab301178c11065d3d3a9682d045ab232902dba6913694262faa0d7ce2c573"
+  },
+  {
+   "code": "POPS_ARCADIA",
+   "origin": [
+    35.6583,
+    -97.3355
+   ],
+   "radiusM": 800,
+   "file": "stage_pops_arcadia.json",
+   "size": 55108,
+   "sha256": "77e4774631174c87d5c7bd99f89e18150342589ee79fe521cdca3846d6785db5"
+  },
+  {
+   "code": "ROUTE66_ELK_CITY",
+   "origin": [
+    35.412,
+    -99.4368
+   ],
+   "radiusM": 800,
+   "file": "stage_route66_elk_city.json",
+   "size": 44744,
+   "sha256": "af9e52b41547c7bcfd21a68f1a1e8feac9571e13e53457653d8cd5f878f380d0"
   },
   {
    "code": "ROYS",
@@ -179,6 +322,50 @@
    "sha256": "5a12693c7c5bb118d1b007727c254a605c1b111937a7b97604872fa3ec87638e"
   },
   {
+   "code": "SALVATION_MOUNTAIN",
+   "origin": [
+    33.2539,
+    -115.47262
+   ],
+   "radiusM": 800,
+   "file": "stage_salvation_mountain.json",
+   "size": 32625,
+   "sha256": "3e77b48ceb7836d69aa076b128a7882428ead58f120d83419e4abcab1a870558"
+  },
+  {
+   "code": "SEE_ROCK_CITY_BARN",
+   "origin": [
+    35.3153,
+    -85.8889
+   ],
+   "radiusM": 800,
+   "file": "stage_see_rock_city_barn.json",
+   "size": 11003,
+   "sha256": "8bcb53cd60b83c038d2d81258a1dc2c6cd75fca190e4ae84979cf10a8ce6b63e"
+  },
+  {
+   "code": "STANTON_COFFEE_POT",
+   "origin": [
+    40.9819,
+    -95.101
+   ],
+   "radiusM": 800,
+   "file": "stage_stanton_coffee_pot.json",
+   "size": 22027,
+   "sha256": "3e0d3bdddb81f9cb27bb6a58786f1530453c4ccfa2138ef7a090bc957173a7e9"
+  },
+  {
+   "code": "SUN_TUNNELS",
+   "origin": [
+    41.3035,
+    -113.864
+   ],
+   "radiusM": 800,
+   "file": "stage_sun_tunnels.json",
+   "size": 31679,
+   "sha256": "99790dbce886cd0524ee98f60df0455327e8b2519386c537037207c35c74d272"
+  },
+  {
    "code": "TEAPOT_DOME",
    "origin": [
     46.4047,
@@ -190,6 +377,17 @@
    "sha256": "21ce6eebf56b483d804b86f8c8a9bd93a2c72d93682ccf17ea2840cf9467ca68"
   },
   {
+   "code": "TWIN_ARROWS",
+   "origin": [
+    35.16105,
+    -111.27945
+   ],
+   "radiusM": 800,
+   "file": "stage_twin_arrows.json",
+   "size": 35631,
+   "sha256": "abf8bb478332410aba04a6037867a4bf6d2b054462da170976f3a7ade4872785"
+  },
+  {
    "code": "UDROP_INN",
    "origin": [
     35.2267,
@@ -199,6 +397,17 @@
    "file": "stage_udrop_inn.json",
    "size": 7591,
    "sha256": "5726bdad14d565530e558170150d670714a9d487d31f217914a930fa9aaa3275"
+  },
+  {
+   "code": "UFO_MUSEUM",
+   "origin": [
+    33.3937,
+    -104.5232
+   ],
+   "radiusM": 800,
+   "file": "stage_ufo_museum.json",
+   "size": 50501,
+   "sha256": "ace8f94c2df74c29b63be7a1086413b6abce8c9afb5a01782fa90e804ac64b02"
   },
   {
    "code": "UNIROYAL_TIRE",

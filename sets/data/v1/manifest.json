@@ -3,6 +3,28 @@
  "date": "2026-12-30",
  "sets": [
   {
+   "code": "BIG_DUCK",
+   "origin": [
+    40.9072,
+    -72.6224
+   ],
+   "radiusM": 800,
+   "file": "stage_big_duck.json",
+   "size": 4474,
+   "sha256": "c6a8c561f0b956de45b26204d01b2f927a4e4c7fea247391bc3a07921677db1d"
+  },
+  {
+   "code": "BLUE_SWALLOW",
+   "origin": [
+    35.1719,
+    -103.7164
+   ],
+   "radiusM": 800,
+   "file": "stage_blue_swallow.json",
+   "size": 9808,
+   "sha256": "7405299642d5c6f9d5fae4772a50845f4a08fddf79f7590dbb24db038d21cb04"
+  },
+  {
    "code": "BLUE_WHALE",
    "origin": [
     36.195,
@@ -12,6 +34,17 @@
    "file": "stage_blue_whale.json",
    "size": 12856,
    "sha256": "cd3b26febe230adc6f1ea49f123bb8245b3eedc7e7383cb5714283de68642afc"
+  },
+  {
+   "code": "BOTTLE_TREE_RANCH",
+   "origin": [
+    34.6907,
+    -117.3395
+   ],
+   "radiusM": 800,
+   "file": "stage_bottle_tree_ranch.json",
+   "size": 95244,
+   "sha256": "fe70d5d703d2e470c4e831f357db2429dc29e205993c9f623a8c2054e96b77f6"
   },
   {
    "code": "CADILLAC_RANCH",
@@ -47,6 +80,28 @@
    "sha256": "9e073db6b7c580247186a3f91a5df25cc39a68b5b4b8955843907e7c5cb3bd8b"
   },
   {
+   "code": "COFFEE_POT",
+   "origin": [
+    40.0233,
+    -78.5167
+   ],
+   "radiusM": 800,
+   "file": "stage_coffee_pot.json",
+   "size": 5768,
+   "sha256": "7aeb9cf346f8d01e5dd4cb96a2d68e8b73f3ca4f064954daf7faee1d3f8a33bb"
+  },
+  {
+   "code": "GOLDEN_DRILLER",
+   "origin": [
+    36.1336,
+    -95.9312
+   ],
+   "radiusM": 800,
+   "file": "stage_golden_driller.json",
+   "size": 10149,
+   "sha256": "211d4b29221289c6dcbe4d3f3bb9973c56210d219ec26a37b17f4dfefad05bdc"
+  },
+  {
    "code": "GREEN_GIANT",
    "origin": [
     43.6375,
@@ -80,6 +135,17 @@
    "sha256": "9d0e6b13606e2baefe64c8488a89f5e77cf4483df5a13056709a4a92abb11d25"
   },
   {
+   "code": "LUCY",
+   "origin": [
+    39.3206,
+    -74.5119
+   ],
+   "radiusM": 800,
+   "file": "stage_lucy.json",
+   "size": 12301,
+   "sha256": "3b987034f2736602890a6aee2212bc9de6ccbad0dc18b0778ee15d98fbdc53d3"
+  },
+  {
    "code": "PEACHOID",
    "origin": [
     35.0953,
@@ -89,6 +155,28 @@
    "file": "stage_peachoid.json",
    "size": 5574,
    "sha256": "72bab301178c11065d3d3a9682d045ab232902dba6913694262faa0d7ce2c573"
+  },
+  {
+   "code": "ROYS",
+   "origin": [
+    34.559,
+    -115.7439
+   ],
+   "radiusM": 800,
+   "file": "stage_roys.json",
+   "size": 4453,
+   "sha256": "5abf587b87422bb6b6510f1324f3a0251c2c06f212ccd12681ecc5d850a4fbe6"
+  },
+  {
+   "code": "TEAPOT_DOME",
+   "origin": [
+    46.4047,
+    -120.2695
+   ],
+   "radiusM": 800,
+   "file": "stage_teapot_dome.json",
+   "size": 7621,
+   "sha256": "21ce6eebf56b483d804b86f8c8a9bd93a2c72d93682ccf17ea2840cf9467ca68"
   },
   {
    "code": "UDROP_INN",
@@ -102,6 +190,17 @@
    "sha256": "5726bdad14d565530e558170150d670714a9d487d31f217914a930fa9aaa3275"
   },
   {
+   "code": "UNIROYAL_TIRE",
+   "origin": [
+    42.2706,
+    -83.2091
+   ],
+   "radiusM": 800,
+   "file": "stage_uniroyal_tire.json",
+   "size": 5303,
+   "sha256": "de6619469356a00b37035f04f9726f776ac734072eccc1482006575ee04485d1"
+  },
+  {
    "code": "WIGWAM_MOTEL",
    "origin": [
     34.9022,
@@ -111,6 +210,17 @@
    "file": "stage_wigwam_motel.json",
    "size": 11401,
    "sha256": "bf61ec0aab019e93d546bdcec612c5c3695847e384e4ee7b23999571f3bc97ed"
+  },
+  {
+   "code": "WIGWAM_RIALTO",
+   "origin": [
+    34.1069,
+    -117.3553
+   ],
+   "radiusM": 800,
+   "file": "stage_wigwam_rialto.json",
+   "size": 8423,
+   "sha256": "d090814d126678ac4b419ce830b866ec9c94ea4f220f855e65a08e0e0ce1857d"
   }
  ]
 }

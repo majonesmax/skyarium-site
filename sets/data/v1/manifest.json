@@ -21,8 +21,8 @@
    ],
    "radiusM": 800,
    "file": "stage_blue_swallow.json",
-   "size": 9808,
-   "sha256": "7405299642d5c6f9d5fae4772a50845f4a08fddf79f7590dbb24db038d21cb04"
+   "size": 27262,
+   "sha256": "3a3b3f03c1e3fca81aeb1adbfa343f8cf549ef37173f5131230e24f7145509b7"
   },
   {
    "code": "BLUE_WHALE",
@@ -164,8 +164,8 @@
    ],
    "radiusM": 800,
    "file": "stage_roys.json",
-   "size": 4453,
-   "sha256": "5abf587b87422bb6b6510f1324f3a0251c2c06f212ccd12681ecc5d850a4fbe6"
+   "size": 4829,
+   "sha256": "5a12693c7c5bb118d1b007727c254a605c1b111937a7b97604872fa3ec87638e"
   },
   {
    "code": "TEAPOT_DOME",
@@ -214,13 +214,13 @@
   {
    "code": "WIGWAM_RIALTO",
    "origin": [
-    34.1069,
-    -117.3553
+    34.1071,
+    -117.35
    ],
    "radiusM": 800,
    "file": "stage_wigwam_rialto.json",
-   "size": 8423,
-   "sha256": "d090814d126678ac4b419ce830b866ec9c94ea4f220f855e65a08e0e0ce1857d"
+   "size": 8419,
+   "sha256": "156368a03e1103e0348e7f3cca18e5ec81e43881e1f97d14d99e42b459492b4b"
   }
  ]
 }

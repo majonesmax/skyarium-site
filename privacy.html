@@ -65,7 +65,7 @@
 
     <div class="summary">
       <p>There's no account, no ads and no tracking. We don't collect anything that identifies you.
-      Your Logbook and settings stay on your iPhone. To show what's flying the app asks public flight and weather services about a point on the map. That point is the place you're watching. Nothing that identifies you is sent. The app also counts how often it's opened, with a random code that changes every month.</p>
+      Your passes and settings stay on your iPhone. To show what's flying the app asks public flight and weather services about a point on the map. That point is the place you're watching. Nothing that identifies you is sent. The app also counts how often it's opened, with a random code that changes every month.</p>
     </div>
 
     <h2>Your location</h2>
@@ -87,7 +87,8 @@
       <tr><td>adsb.fi, adsb.lol</td><td>Live flights nearby</td><td>A map position and a radius</td></tr>
       <tr><td>adsbdb</td><td>Aircraft details and routes</td><td>The aircraft's public transponder code and callsign</td></tr>
       <tr><td>adsb.im</td><td>Flight routes</td><td>The callsigns of nearby flights and where those planes are (plain http, as adsb.im asks, to spare its server)</td></tr>
-      <tr><td>skyarium.app (GitHub Pages)</td><td>Flight routes, as a backup; the app's settings file (which data services to use and how often); the space station's orbit; the list of planes Summon picks from; local landmarks like water towers and radio masts, from the FAA's public obstacle data; and city lights at night, from NASA's public night-lights map</td><td>Which airline's route list to download. For landmarks and city lights it's the 1-degree areas (roughly 70 miles across) around the place you're watching. Nothing is sent for the settings file, the orbit or the Summon list</td></tr>
+      <tr><td>skyarium.app (GitHub Pages)</td><td>Flight routes, as a backup; the app's settings file (which data services to use and how often); the space station's orbit; the list of planes Summon picks from; local landmarks like water towers and radio masts, from the FAA's public obstacle data; city lights at night, from NASA's public night-lights map; and short notes on the places a followed flight passes over</td><td>Which airline's route list to download. For landmarks and city lights it's the 1-degree areas (roughly 70 miles across) around the place you're watching. Nothing is sent for the settings file, the orbit or the Summon list</td></tr>
+      <tr><td>skyarium-vm.pirateradio.dev (Cloudflare)</td><td>A flight you choose to follow: where it's going, its times and where it is now. It covers airline flights only</td><td>The flight number you typed or tapped. Never your location</td></tr>
       <tr><td>gates.pirateradio.dev (Cloudflare)</td><td>Which jets are parked at MSP's gates when you watch from MSP's viewing area. It's a list we keep from adsb.fi's public data</td><td>Nothing. It's a plain request for one file</td></tr>
       <tr><td>planespotters.net</td><td>Aircraft photos</td><td>The aircraft's public registration</td></tr>
       <tr><td>Open-Meteo, aviationweather.gov</td><td>Weather and which way airports are landing</td><td>A map position</td></tr>
@@ -113,7 +114,7 @@
 
     <h2>On your phone only</h2>
     <ul>
-      <li>Your Logbook of saved flights and your settings.</li>
+      <li>Your passes of saved flights and your settings.</li>
       <li>A short diagnostic log (what the flight feed said about a plane you were watching, what the
       wall announced), used to improve the app. It stays in the app's storage and is never sent anywhere. It's deleted with the app.</li>
     </ul>
@@ -125,7 +126,7 @@
     It also uses a few things Skyarium doesn't.</p>
     <ul>
       <li><strong>The camera.</strong> Spotter finds planes in the camera picture with a model that runs on
-      your iPhone. The picture is never sent anywhere. The photos it takes are kept in your Logbook on your phone.</li>
+      your iPhone. The picture is never sent anywhere. The photos it takes are kept with their passes on your phone.</li>
       <li><strong>Your photo library.</strong> Spotter adds a photo to your library only when you tap Save on it.
       It can't see your other photos. A saved photo includes when and where you took it, like any camera photo.</li>
       <li><strong>Compass and motion.</strong> Spotter reads the compass and motion sensors to work out where the

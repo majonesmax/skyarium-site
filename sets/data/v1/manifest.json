@@ -1,0 +1,116 @@
+{
+ "format": 1,
+ "date": "2026-12-30",
+ "sets": [
+  {
+   "code": "BLUE_WHALE",
+   "origin": [
+    36.195,
+    -95.7178
+   ],
+   "radiusM": 800,
+   "file": "stage_blue_whale.json",
+   "size": 12856,
+   "sha256": "cd3b26febe230adc6f1ea49f123bb8245b3eedc7e7383cb5714283de68642afc"
+  },
+  {
+   "code": "CADILLAC_RANCH",
+   "origin": [
+    35.18722,
+    -101.98704
+   ],
+   "radiusM": 800,
+   "file": "stage_cadillac_ranch.json",
+   "size": 90502,
+   "sha256": "5f589ed064e0dddc67be816defd41ebcc79e0a33603bdce95f2e9512b22d7eb9"
+  },
+  {
+   "code": "CARHENGE",
+   "origin": [
+    42.1422,
+    -102.8578
+   ],
+   "radiusM": 800,
+   "file": "stage_carhenge.json",
+   "size": 36564,
+   "sha256": "dc1a7f7c47a5d41919c1c10d80abae75f901d3502ec171247cb2c238b280fcad"
+  },
+  {
+   "code": "CATSUP",
+   "origin": [
+    38.6629,
+    -89.9823
+   ],
+   "radiusM": 800,
+   "file": "stage_catsup.json",
+   "size": 6606,
+   "sha256": "9e073db6b7c580247186a3f91a5df25cc39a68b5b4b8955843907e7c5cb3bd8b"
+  },
+  {
+   "code": "GREEN_GIANT",
+   "origin": [
+    43.6375,
+    -94.1009
+   ],
+   "radiusM": 800,
+   "file": "stage_green_giant.json",
+   "size": 12247,
+   "sha256": "f40c6500ebc5f90231e35785e7c621f1a707adc39bbb96a358d4b6528ea29c4d"
+  },
+  {
+   "code": "GROOM",
+   "origin": [
+    35.2077,
+    -101.0868
+   ],
+   "radiusM": 800,
+   "file": "stage_groom.json",
+   "size": 4895,
+   "sha256": "813b8fdeaa0d7c3d55d85382e8c78a7c7b7763ba55e269b1da48c407946b8413"
+  },
+  {
+   "code": "LONGABERGER",
+   "origin": [
+    40.0628,
+    -82.3536
+   ],
+   "radiusM": 800,
+   "file": "stage_longaberger.json",
+   "size": 10812,
+   "sha256": "9d0e6b13606e2baefe64c8488a89f5e77cf4483df5a13056709a4a92abb11d25"
+  },
+  {
+   "code": "PEACHOID",
+   "origin": [
+    35.0953,
+    -81.6858
+   ],
+   "radiusM": 800,
+   "file": "stage_peachoid.json",
+   "size": 5574,
+   "sha256": "72bab301178c11065d3d3a9682d045ab232902dba6913694262faa0d7ce2c573"
+  },
+  {
+   "code": "UDROP_INN",
+   "origin": [
+    35.2267,
+    -100.2487
+   ],
+   "radiusM": 800,
+   "file": "stage_udrop_inn.json",
+   "size": 7591,
+   "sha256": "5726bdad14d565530e558170150d670714a9d487d31f217914a930fa9aaa3275"
+  },
+  {
+   "code": "WIGWAM_MOTEL",
+   "origin": [
+    34.9022,
+    -110.1683
+   ],
+   "radiusM": 800,
+   "file": "stage_wigwam_motel.json",
+   "size": 11401,
+   "sha256": "bf61ec0aab019e93d546bdcec612c5c3695847e384e4ee7b23999571f3bc97ed"
+  }
+ ]
+}

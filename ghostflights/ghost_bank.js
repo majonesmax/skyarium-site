@@ -1,15 +1,16 @@
 // Tonight's ghost flights from Ghostflights' schedule bank (docs/GHOSTS.md › Version 2, D301), worked out the way the
 // app does it (Tailspot/Sky/GhostBank.swift) and by the broadcast's own rules (ghostflights' sim/feed.js: flies(),
-// thenIn(), cruiseFt(), the station's paint()). Every airline, every real flight that leaves from 9 PM at its origin's
-// clock and lands by 7 AM at its destination's, less the through flights read as one leg, and one flagged extra that
-// isn't Ghostflights' (Western's nightly DC-10 to Palm Springs, a special flight).
+// thenIn(), cruiseFt(), the station's paint()). Every airline, every real flight with an end in the night: taking off
+// from 8 PM to 7 AM at its origin's clock, or landing from 8 PM to 7 AM at its destination's (D528). An end outside
+// the night is marked (leavesByDay, landsByDay) and the ghost isn't drawn near it. Less the through flights read as one
+// leg, plus one flagged extra that isn't Ghostflights' (Western's nightly DC-10 to Palm Springs, a special flight).
 //
 // In a page: <script src="ghost_bank.js"></script>, then GhostBank.night(bank, n). In Node: await import() it.
 // tools/ghosts/selection_fixture.mjs checks it against Ghostflights' engine and writes the fixture GhostFlightTests
 // holds the app to.
 (function () {
   const DAY = 86_400_000, RAD = Math.PI / 180;
-  const LEAVE_FROM = 21 * 60, LAND_BY = 7 * 60;
+  const LEAVE_FROM = 20 * 60, LAND_BY = 7 * 60;
   const SPEED_KT = { MD82: 430, DC91: 420, DC93: 425, DC95: 430, B722: 455, B733: 430, B752: 460, B747: 490, B74S: 500, DC10: 475,
     L101: 475, L15: 490, A30B: 460, B462: 390, CV580: 290 };
   const HEAVY = new Set(['B747', 'B74S', 'DC10', 'L101', 'L15']);
@@ -23,13 +24,19 @@
   const ahead = (row) => mod(row[10] - row[3] - row[5] + 720, 1440) - 720;
   // Not a through flight read as one leg: a block more than half again the type's time plus half an hour.
   const plausible = (row, airports) => row[5] <= (nm(airports[row[1]], airports[row[2]]) / SPEED_KT[row[9]] * 60 + 25) * 1.5 + 30;
-  // Which part of a night it flies: 'evening' (leaves from 9 PM on the night's date), 'morning' (leaves after midnight,
-  // the next date), or null (lands after 7 AM, or leaves in the day).
+  // Which part of a night it flies: 'morning' (takes off after midnight, by 7 AM, on the next date), 'evening' (takes off
+  // from 8 PM on the night's date, or earlier that day and lands from 8 PM to 7 AM), or null (neither end in the night).
   function part(row) {
+    const e = ends(row);
+    if (e.leaves) return row[3] < LAND_BY ? 'morning' : 'evening';
+    return e.lands ? 'evening' : null;
+  }
+  // Which of its ends are in the night: taking off from 8 PM to 7 AM at its origin's clock, landing from 8 PM to 7 AM
+  // at its destination's.
+  function ends(row) {
     const [, , , leave, , block] = row, lands = leave + block + ahead(row);
-    if (leave >= LEAVE_FROM && lands <= 1440 + LAND_BY) return 'evening';
-    if (leave < LAND_BY && lands <= LAND_BY) return 'morning';
-    return null;
+    if (leave < LAND_BY) return { leaves: true, lands: lands <= LAND_BY };
+    return { leaves: leave >= LEAVE_FROM, lands: lands >= LEAVE_FROM && lands <= 1440 + LAND_BY };
   }
   // feed.js's thenIn and flies(): its weekday in its airline's year, within its date notes (ISO dates in the bank).
   function thenIn(d, year) {
@@ -83,7 +90,7 @@
         if (!p || !plausible(row, airports)) continue;
         const d = p === 'evening' ? n : n + 1;
         if (!flies(row, d, a.year)) continue;
-        const [number, from, to, leave, offset, block, , , , kind, arrives] = row;
+        const [number, from, to, leave, offset, block, , , , kind, arrives] = row, e = ends(row);
         const depart = d * DAY + (offset + leave) * 60_000, t = a.types[kind];
         const deck = t.paints.flatMap(([s, k]) => Array(k).fill(s));
         const p0 = airports[from].slice(0, 2), p1 = airports[to].slice(0, 2), miles = nm(p0, p1);
@@ -93,7 +100,7 @@
           from, to, fromPos: p0, toPos: p1, fromCity: airports[from][2], toCity: airports[to][2],
           depart: iso(depart), arrive: iso(depart + block * 60_000), departLocal: clock(leave), arriveLocal: clock(arrives),
           cruiseFt: cruiseFt(miles, kind, eastbound(p0, p1), `${a.seededAs ?? code}${number}${from}${to}`), cruiseKt: cruiseKt(kind, miles, block),
-          channel: a.channel, night: n,
+          channel: a.channel, night: n, ...(e.leaves ? {} : { leavesByDay: true }), ...(e.lands ? {} : { landsByDay: true }),
         });
       }
       mine.sort((x, y) => x.depart.localeCompare(y.depart) || x.number - y.number || x.from.localeCompare(y.from));
@@ -128,5 +135,5 @@
   // Whether a row ever flies a night (whatever the day): the page's night cities and types.
   const atNight = (row, airports) => !!part(row) && plausible(row, airports);
 
-  globalThis.GhostBank = { night, extras, dayOf, atNight, flies, cruiseFt, cruiseKt, plausible, part, LEAVE_FROM, LAND_BY };
+  globalThis.GhostBank = { night, extras, dayOf, atNight, flies, cruiseFt, cruiseKt, plausible, part, ends, LEAVE_FROM, LAND_BY };
 })();

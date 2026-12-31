@@ -47,6 +47,17 @@
    "sha256": "fe70d5d703d2e470c4e831f357db2429dc29e205993c9f623a8c2054e96b77f6"
   },
   {
+   "code": "CABAZON",
+   "origin": [
+    33.9196,
+    -116.7707
+   ],
+   "radiusM": 800,
+   "file": "stage_cabazon.json",
+   "size": 17152,
+   "sha256": "b4d1e580ec9815892ad75536ead5b5700e2344f68c4698fa0bbb16b4157e045e"
+  },
+  {
    "code": "CADILLAC_RANCH",
    "origin": [
     35.18722,

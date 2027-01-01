@@ -1,6 +1,6 @@
 {
  "format": 1,
- "date": "2026-12-30",
+ "date": "2026-12-31",
  "sets": [
   {
    "code": "ABITA_MYSTERY_HOUSE",
@@ -23,6 +23,17 @@
    "file": "stage_albert_the_bull.json",
    "size": 15114,
    "sha256": "83bc86e629ba62432620cf5d8bd48f66dad82a67ebad77b3c8d2cfb3d6557fcb"
+  },
+  {
+   "code": "BIG_CHICKEN",
+   "origin": [
+    33.95137,
+    -84.52047
+   ],
+   "radiusM": 800,
+   "file": "stage_big_chicken.json",
+   "size": 15547,
+   "sha256": "dd416a26750c82f2fb7b53346ca86989ddf1df9b85801c83563dc4e7534c9ffc"
   },
   {
    "code": "BIG_DUCK",
@@ -201,6 +212,28 @@
    "sha256": "b8a46b8ee6c4f52cbef1a6e25a261e1c39d127992f95927c5d831c41f4809b4a"
   },
   {
+   "code": "HOLLYWOOD_SIGN",
+   "origin": [
+    34.13406,
+    -118.32159
+   ],
+   "radiusM": 1000,
+   "file": "stage_hollywood_sign.json",
+   "size": 429,
+   "sha256": "abee81a723e4f5445b5c2596b53e515c932f9e0ab2afbee183eac8b8d0a8d825"
+  },
+  {
+   "code": "HOOD_MILK_BOTTLE",
+   "origin": [
+    42.35166,
+    -71.0502
+   ],
+   "radiusM": 800,
+   "file": "stage_hood_milk_bottle.json",
+   "size": 21839,
+   "sha256": "4112947e6d8a3d714ac4a061996b61deb6517f64af3718bf5cb0f938713b4aaf"
+  },
+  {
    "code": "IDAHO_POTATO_MUSEUM",
    "origin": [
     43.1895,
@@ -278,6 +311,17 @@
    "sha256": "b00e550ad0bb84df7adfaedf79c6153665718039454c0df3f18b9602a836eb2a"
   },
   {
+   "code": "PARTHENON",
+   "origin": [
+    36.1497,
+    -86.8133
+   ],
+   "radiusM": 800,
+   "file": "stage_parthenon.json",
+   "size": 59916,
+   "sha256": "bbe021479f974efd912638d5b2a098cde48e5466d3dc296153e807fd59fe0841"
+  },
+  {
    "code": "PEACHOID",
    "origin": [
     35.0953,
@@ -298,6 +342,17 @@
    "file": "stage_pops_arcadia.json",
    "size": 55108,
    "sha256": "77e4774631174c87d5c7bd99f89e18150342589ee79fe521cdca3846d6785db5"
+  },
+  {
+   "code": "RANDYS_DONUTS",
+   "origin": [
+    33.96185,
+    -118.37038
+   ],
+   "radiusM": 800,
+   "file": "stage_randys_donuts.json",
+   "size": 36535,
+   "sha256": "a1afda9c8ef6478605341c480cbc33e3210f543edf14ad19680f49da103ce523"
   },
   {
    "code": "ROUTE66_ELK_CITY",
@@ -342,6 +397,39 @@
    "file": "stage_see_rock_city_barn.json",
    "size": 11003,
    "sha256": "8bcb53cd60b83c038d2d81258a1dc2c6cd75fca190e4ae84979cf10a8ce6b63e"
+  },
+  {
+   "code": "SEVEN_MAGIC_MOUNTAINS",
+   "origin": [
+    35.8384,
+    -115.2709
+   ],
+   "radiusM": 800,
+   "file": "stage_seven_magic_mountains.json",
+   "size": 27874,
+   "sha256": "36039e4583fd53243e097f76022a5c82d22ff999ce03e3f8a2b11f92f6349ade"
+  },
+  {
+   "code": "SLUGGER_BAT",
+   "origin": [
+    38.257286,
+    -85.763808
+   ],
+   "radiusM": 800,
+   "file": "stage_slugger_bat.json",
+   "size": 43201,
+   "sha256": "eb2ad662d1ae00b5c157a4aa09608bdf1b33164abd1129f37d80a9af6b12e532"
+  },
+  {
+   "code": "SPIRAL_JETTY",
+   "origin": [
+    41.4377,
+    -112.6689
+   ],
+   "radiusM": 800,
+   "file": "stage_spiral_jetty.json",
+   "size": 30823,
+   "sha256": "49a8422e888de32844e738724628883d1043d40d87b4e21eea017e0005ed9923"
   },
   {
    "code": "STANTON_COFFEE_POT",
@@ -441,6 +529,28 @@
    "file": "stage_wigwam_rialto.json",
    "size": 8419,
    "sha256": "156368a03e1103e0348e7f3cca18e5ec81e43881e1f97d14d99e42b459492b4b"
+  },
+  {
+   "code": "WINCHESTER_HOUSE",
+   "origin": [
+    37.31836,
+    -121.95076
+   ],
+   "radiusM": 800,
+   "file": "stage_winchester_house.json",
+   "size": 37407,
+   "sha256": "1b0d329616015705d912de2d4afcbf3576fd9bdbc4adccdfc68c7b3f0866b2fc"
+  },
+  {
+   "code": "WONDER_WHEEL",
+   "origin": [
+    40.57404,
+    -73.97915
+   ],
+   "radiusM": 800,
+   "file": "stage_wonder_wheel.json",
+   "size": 41499,
+   "sha256": "d8e38da36203d36a3f05543e77c9c508dd99e1996e89beb60bcbec5eb0f35ce4"
   }
  ]
 }

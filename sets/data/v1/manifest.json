@@ -25,6 +25,17 @@
    "sha256": "83bc86e629ba62432620cf5d8bd48f66dad82a67ebad77b3c8d2cfb3d6557fcb"
   },
   {
+   "code": "BENA_BIG_FISH",
+   "origin": [
+    47.35172,
+    -94.26642
+   ],
+   "radiusM": 800,
+   "file": "stage_bena_big_fish.json",
+   "size": 22731,
+   "sha256": "025eced5b791c8a4733533c4b0d8e3502487b9bd5131ea41ecb47546aa042a71"
+  },
+  {
    "code": "BIG_CHICKEN",
    "origin": [
     33.95137,
@@ -45,6 +56,17 @@
    "file": "stage_big_duck.json",
    "size": 4474,
    "sha256": "c6a8c561f0b956de45b26204d01b2f927a4e4c7fea247391bc3a07921677db1d"
+  },
+  {
+   "code": "BIG_OLE",
+   "origin": [
+    45.891053,
+    -95.377263
+   ],
+   "radiusM": 800,
+   "file": "stage_big_ole.json",
+   "size": 43338,
+   "sha256": "5e0c87e48e8a2841971253e090b0eb9a2afe35a0de7b3a6ca845867084c13780"
   },
   {
    "code": "BISHOP_CASTLE",
@@ -155,6 +177,17 @@
    "file": "stage_coffee_pot.json",
    "size": 5768,
    "sha256": "7aeb9cf346f8d01e5dd4cb96a2d68e8b73f3ca4f064954daf7faee1d3f8a33bb"
+  },
+  {
+   "code": "CORN_TOWER",
+   "origin": [
+    44.00544,
+    -92.46016
+   ],
+   "radiusM": 800,
+   "file": "stage_corn_tower.json",
+   "size": 57311,
+   "sha256": "d492d7dccceabc97202ed110edcc5229cb4f9b85513cd5bfdd84ba51ed40d7cf"
   },
   {
    "code": "GARDEN_OF_EDEN",
@@ -289,6 +322,17 @@
    "sha256": "db47d25282abd944a27ad61e6d729a308ba2c7a88706c0aff401d61071bb3554"
   },
   {
+   "code": "OTTO_OTTER",
+   "origin": [
+    46.276953,
+    -96.061362
+   ],
+   "radiusM": 800,
+   "file": "stage_otto_otter.json",
+   "size": 15399,
+   "sha256": "d2afa21175e7e923640d5808bfe48094b3474128b785d7c4d4ad75fc0eb21f10"
+  },
+  {
    "code": "PAISANO_PETE",
    "origin": [
     30.8929,
@@ -322,6 +366,17 @@
    "sha256": "bbe021479f974efd912638d5b2a098cde48e5466d3dc296153e807fd59fe0841"
   },
   {
+   "code": "PAUL_BUNYAN_BABE",
+   "origin": [
+    47.47044,
+    -94.87892
+   ],
+   "radiusM": 800,
+   "file": "stage_paul_bunyan_babe.json",
+   "size": 50425,
+   "sha256": "8eed37f9b6a0725017dfd80aa0f2bf08b2aa2d60c9fb73e56d673627c4c6fadf"
+  },
+  {
    "code": "PEACHOID",
    "origin": [
     35.0953,
@@ -331,6 +386,17 @@
    "file": "stage_peachoid.json",
    "size": 5574,
    "sha256": "72bab301178c11065d3d3a9682d045ab232902dba6913694262faa0d7ce2c573"
+  },
+  {
+   "code": "PELICAN",
+   "origin": [
+    46.569716,
+    -96.082473
+   ],
+   "radiusM": 800,
+   "file": "stage_pelican.json",
+   "size": 35323,
+   "sha256": "d21243bbae9734782416dd8f92d2c21a4f0962e611cdae94176d91c9751c5665"
   },
   {
    "code": "POPS_ARCADIA",
@@ -432,6 +498,17 @@
    "sha256": "49a8422e888de32844e738724628883d1043d40d87b4e21eea017e0005ed9923"
   },
   {
+   "code": "ST_URHO",
+   "origin": [
+    46.749817,
+    -95.095395
+   ],
+   "radiusM": 800,
+   "file": "stage_st_urho.json",
+   "size": 26379,
+   "sha256": "2547b5bb877903318cb1344f5ffae78cbbe8b205cf2c2cd3af6865c37719ba9b"
+  },
+  {
    "code": "STANTON_COFFEE_POT",
    "origin": [
     40.9819,
@@ -476,6 +553,17 @@
    "sha256": "abf8bb478332410aba04a6037867a4bf6d2b054462da170976f3a7ade4872785"
   },
   {
+   "code": "TWINE_BALL",
+   "origin": [
+    45.09634,
+    -94.41016
+   ],
+   "radiusM": 800,
+   "file": "stage_twine_ball.json",
+   "size": 57326,
+   "sha256": "78476fda1c7f8dce4462aa8b7c99cefa897b89af2f076aa52033c3c65094ef7c"
+  },
+  {
    "code": "UDROP_INN",
    "origin": [
     35.2267,
@@ -507,6 +595,17 @@
    "file": "stage_uniroyal_tire.json",
    "size": 5303,
    "sha256": "de6619469356a00b37035f04f9726f776ac734072eccc1482006575ee04485d1"
+  },
+  {
+   "code": "VIRGINIA_LOON",
+   "origin": [
+    47.52499,
+    -92.54344
+   ],
+   "radiusM": 800,
+   "file": "stage_virginia_loon.json",
+   "size": 45020,
+   "sha256": "a95e780b17958fc4463e91fdb1e200cadd92d529db0629b7bc11a331115bf47c"
   },
   {
    "code": "WIGWAM_MOTEL",
